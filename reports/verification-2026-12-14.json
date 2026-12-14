@@ -1,0 +1,2798 @@
+{
+  "date": "2026-12-14",
+  "baseCommit": "34735ee164065fc3510a8239e17d6ae5b44f9972",
+  "publishedAttempted": 103,
+  "archivedRetained": 4,
+  "addedRecords": [],
+  "uniqueDirectSourceUrlsAttempted": 217,
+  "sourceAccess": {
+    "http200": 189,
+    "blocked401403429": 15,
+    "otherHttpErrors": 8,
+    "requestErrors": 5
+  },
+  "outcomes": {
+    "fullyVerified": 0,
+    "partial": 103,
+    "blockedOnly": 0,
+    "archivedRetained": 4
+  },
+  "listingChanges": {},
+  "newRecordsAdded": [],
+  "records": [
+    {
+      "id": "aeop",
+      "title": "Army STEM internships and fellowships (formerly AEOP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://armystem.us/internships",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/internships",
+          "error": null,
+          "sha256": "fe8220049b977d97fe9030b45def64dba858fb6903f5bb1f5022946a4169ca00"
+        },
+        {
+          "url": "https://usaeop.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/",
+          "error": null,
+          "sha256": "97f0de86726e24c084f85143ddb1c64b5be61ba7bfee8e7ea3d6e3c59bca06e8"
+        },
+        {
+          "url": "https://aeopinternships-fellowships.org/internships/",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/internships",
+          "error": null,
+          "sha256": "9b5b68988c3a8435df1096ffdd6cbd4e6b18c44dade0e0e7800957487feb2800"
+        },
+        {
+          "url": "https://aeopinternships-fellowships.org/fellowships/",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/internships",
+          "error": null,
+          "sha256": "d7409c6a877612d934b760404418c4b5a7557e9beb18f5a75c5d8c51a468d12b"
+        },
+        {
+          "url": "https://aeopinternships-fellowships.org/faq/",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/internships",
+          "error": null,
+          "sha256": "2fdd6720f956b6b4497d940641311664e15835cb666d497136994d724279e6c3"
+        },
+        {
+          "url": "https://armystem.us/faq",
+          "httpStatus": 200,
+          "finalUrl": "https://armystem.us/faq",
+          "error": null,
+          "sha256": "cc35eb48c5a48c4c459189efeaa0dd927ae1fbf298300bef018bdef8ff009297"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "aerospace-corp",
+      "title": "The Aerospace Corporation internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://aerospace.org/careers/students-and-recent-graduates",
+          "httpStatus": 403,
+          "finalUrl": "https://aerospace.org/careers/students-and-recent-graduates",
+          "error": null,
+          "sha256": "8693a12600081b9ee5e5fde027d180ab13233e0a442d62ae6038dc5cf136aafc"
+        },
+        {
+          "url": "https://aerospace.org/sites/default/files/2025-02/Internship%20Program_0.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://aerospace.org/sites/default/files/2025-02/Internship%20Program_0.pdf",
+          "error": null,
+          "sha256": "9069116b72e84a540c517b8e5c0d227c517d13a497ae42d9752d53099db8c2d3"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "aerovironment-internships",
+      "title": "AeroVironment defense-technology internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.avinc.com/careers/internships/",
+          "httpStatus": null,
+          "finalUrl": null,
+          "error": "SSLError: HTTPSConnectionPool(host='www.avinc.com', port=443): Max retries exceeded with url: /careers/internships/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))",
+          "sha256": null
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "af-assure",
+      "title": "Air Force ASSURE undergraduate research (at NSF REU sites)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afresearchlab.com/scholarship/assure/",
+          "httpStatus": 502,
+          "finalUrl": "https://afresearchlab.com/scholarship/assure/",
+          "error": null,
+          "sha256": "2b0931460f370bebc359538fdfc09f328391dec75bba90ac5d61c3435846419a"
+        },
+        {
+          "url": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282123/afosr-funding-opportunities-educational-programs/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282123/afosr-funding-opportunities-educational-programs/",
+          "error": null,
+          "sha256": "9e91e28f488c55d8f6fac054d826b9de829b0d5c8287c9ff4ca7eacc52b7ec6a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "af-pcip",
+      "title": "Air Force Premier College Intern Program (PCIP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afciviliancareers.com/currentstudents/",
+          "httpStatus": 200,
+          "finalUrl": "https://afciviliancareers.com/currentstudents/",
+          "error": null,
+          "sha256": "a69dd47cbd9a17d2a2d18802b172e844d24af2c3ab9d93cb822e3fdb7cc16a81"
+        },
+        {
+          "url": "https://afciviliancareers.com/studentsandgraduates/AFIntern_FAQ.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://afciviliancareers.com/studentsandgraduates/AFIntern_FAQ.pdf",
+          "error": null,
+          "sha256": "094a1540924f9fcd9ca3fd1ba428be66a8e104fcfafef1dbae105957ac31aee1"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "af-sffp",
+      "title": "Air Force Summer Faculty Fellowship Program (on hold)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afsffp.sysplus.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://afsffp.sysplus.com/",
+          "error": null,
+          "sha256": "4991b198e981f77d2373cedb1ebc05b3e869ad4a1d48bc66ff4c92abd0306f27"
+        },
+        {
+          "url": "https://afresearchlab.com/afosr-summer-faculty-fellowship-program/",
+          "httpStatus": 502,
+          "finalUrl": "https://afresearchlab.com/afosr-summer-faculty-fellowship-program/",
+          "error": null,
+          "sha256": "2b0931460f370bebc359538fdfc09f328391dec75bba90ac5d61c3435846419a"
+        },
+        {
+          "url": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282103/afosr-funding-opportunities/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282103/afosr-funding-opportunities/",
+          "error": null,
+          "sha256": "216a69ffb3d2cf85d36d6d68743aba38351c62acace9885e47938db4872cae27"
+        },
+        {
+          "url": "https://afresearchlab.com/scholarship/sffp/",
+          "httpStatus": 502,
+          "finalUrl": "https://afresearchlab.com/scholarship/sffp/",
+          "error": null,
+          "sha256": "2b0931460f370bebc359538fdfc09f328391dec75bba90ac5d61c3435846419a"
+        },
+        {
+          "url": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282123/afosr-funding-opportunities-educational-programs/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282123/afosr-funding-opportunities-educational-programs/",
+          "error": null,
+          "sha256": "9e91e28f488c55d8f6fac054d826b9de829b0d5c8287c9ff4ca7eacc52b7ec6a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afosr-yip",
+      "title": "Air Force Young Investigator Program (FY2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
+          "httpStatus": 200,
+          "finalUrl": "https://simpler.grants.gov/opportunity/c342c01d-4f34-440f-8bb2-4bdd4d763df0",
+          "error": null,
+          "sha256": "b43210d76e07ea43a0aa0cd792f85cf5b029de314877eff6638c0be0fe82fbd7"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/84ad5127-ad85-4495-8277-01179ad54902/FA955026S0003FY27YIPFINAL.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/84ad5127-ad85-4495-8277-01179ad54902/FA955026S0003FY27YIPFINAL.pdf",
+          "error": null,
+          "sha256": "ce5052c0fbe0f6e3f9d3a0e0d8bd4f9a96c80fd40dcc17d2b2efe6d749131353"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/158dba47-2048-4d96-a323-d7dd664cbe06/FA955026S0003_FY27_Amendment_0001.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/158dba47-2048-4d96-a323-d7dd664cbe06/FA955026S0003_FY27_Amendment_0001.pdf",
+          "error": null,
+          "sha256": "f1c43820cae2d66236249189921be5b82feda2ad35a223a7811ee2cdb415a36a"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/2ae09518-0cf8-4c47-baab-0e41f6c99059/Appendix_1_-_SECURITY_PROGRAM_QUESTIONNAIRE.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/2ae09518-0cf8-4c47-baab-0e41f6c99059/Appendix_1_-_SECURITY_PROGRAM_QUESTIONNAIRE.pdf",
+          "error": null,
+          "sha256": "50482f1e096626d26e78e03fb5763d75f067aa73f005d1c825d5b39febee65be"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/90005acc-bb55-4bc1-9048-eb0e6c5a7249/Appendix_2_-_AFRL_Privacy_Act_for_Covered_Individuals.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/90005acc-bb55-4bc1-9048-eb0e6c5a7249/Appendix_2_-_AFRL_Privacy_Act_for_Covered_Individuals.pdf",
+          "error": null,
+          "sha256": "a6bd25744a0ef2633c75c25eb68b56b68424e7b390a6596257deb6139f967ffb"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/850af80d-f750-4036-a373-5b1de52e4bbb/FA955026S0003_FY27_Amendment_0002.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/c342c01d-4f34-440f-8bb2-4bdd4d763df0/attachments/850af80d-f750-4036-a373-5b1de52e4bbb/FA955026S0003_FY27_Amendment_0002.pdf",
+          "error": null,
+          "sha256": "f1d0a8ef3cb60f81ac19be465a3fe1580aae7ddd7909fc5c0c4e237aeb70754a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-afwerx",
+      "title": "AFRL Scholars at AFWERX",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/afwerx/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/afwerx/",
+          "error": null,
+          "sha256": "10a9d4c0fb69b247e040030dcfe2fd467ec915b2bab8e08174155206540b8c47"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-catalyst",
+      "title": "AFRL Scholars at Catalyst Campus",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/",
+          "error": null,
+          "sha256": "4d6c3814b2fdcda8c3961a05d857b872ae4d32e0583e1c8c398ab2e75b1d5a4b"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-edwards",
+      "title": "AFRL Scholars at Edwards AFB",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/edwards-afb/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/edwards-afb/",
+          "error": null,
+          "sha256": "e0cb459a7acb4041edbe81874c9ef6605318a88582153d5a8daf0c81f2427530"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-eglin",
+      "title": "AFRL Scholars at Eglin AFB",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/eglin/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/eglin/",
+          "error": null,
+          "sha256": "d5ea1b931a4429c4f3d08d7191b4cf34fd02bc0649e16ebda0aa59764135d55a"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-kirtland",
+      "title": "AFRL Scholars at Kirtland AFB",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/kirtland/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/kirtland/",
+          "error": null,
+          "sha256": "ac98c5362c3cf1c646c73b759b7568bbff63810115a92de8f089076452c8d813"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-ml-rcp",
+      "title": "AFRL Minority Leaders Research Collaboration Program (ML-RCP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://mlrcp.afresearchlab.com/",
+          "httpStatus": null,
+          "finalUrl": null,
+          "error": "ConnectionError: HTTPSConnectionPool(host='mlrcp.afresearchlab.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='mlrcp.afresearchlab.com', port=443): Failed to resolve 'mlrcp.afresearchlab.com' ([Errno 11001] getaddrinfo failed)\"))",
+          "sha256": null
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-repperger",
+      "title": "AFRL Repperger Research Intern Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://orise.orau.gov/afrl/",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/",
+          "error": null,
+          "sha256": "852b67e7c14c6dc5c1495c955500244352cc0011027486caef3001a9dddcf6de"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/applicants/index.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/applicants/index.html",
+          "error": null,
+          "sha256": "96fd8281a9d938920537ca93cba6276e712a45d51d991f5c4a86158cc8b6057b"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/project-catalog.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/project-catalog.html",
+          "error": null,
+          "sha256": "5a48743232bf2fa2b36a940ac1a982f70ab53e9292c6709a6798e649cd850d06"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/documents/repperger-docs/2026/afrl-rhb-26-01-mcintire.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/documents/repperger-docs/2026/afrl-rhb-26-01-mcintire.pdf",
+          "error": null,
+          "sha256": "3bcd766797047850587d3c0e244a70175c7d458c22d0a863782af8cee6d24350"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/documents/repperger-docs/2026/afrl-rhd-26-02-burns.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/documents/repperger-docs/2026/afrl-rhd-26-02-burns.pdf",
+          "error": null,
+          "sha256": "28489bba9abaf2a7bfa195764710c0f2c790f5bc3166d6e845458175bbcd7aa7"
+        },
+        {
+          "url": "https://zintellect.com/Opportunity/Details/AFRL-711HPW-2027-Repperger",
+          "httpStatus": 200,
+          "finalUrl": "https://zintellect.com/Opportunity/Details/AFRL-711HPW-2027-Repperger",
+          "error": null,
+          "sha256": "506be48cc7adc89cfba754d06c7b723e38e095d3f46e75c0aa400bb9b17b36a8"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/documents/repperger-docs/2027/afrl-rhw-27-01_network-characterization-and-monitoring-via-mixed-modeling-of-network-properties.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/documents/repperger-docs/2027/afrl-rhw-27-01_network-characterization-and-monitoring-via-mixed-modeling-of-network-properties.pdf",
+          "error": null,
+          "sha256": "01f9eaa3e94ab7a48761284006eea94b770e9cf6858317b999bdc09f06006fc6"
+        },
+        {
+          "url": "https://orise.orau.gov/afrl/documents/repperger-docs/2027/afrl-rhd-27-12_assessing-material-performance-using-laser-melt-dynamics-and-brdf-characterization.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/afrl/documents/repperger-docs/2027/afrl-rhd-27-12_assessing-material-performance-using-laser-melt-dynamics-and-brdf-characterization.pdf",
+          "error": null,
+          "sha256": "a5f82bf51afeaa612fdf1be6d5d72e91cb945c2239c6bc60da1e4a542d25f5ed"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-rome",
+      "title": "AFRL Scholars at Rome Laboratory",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/rome/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/rome/",
+          "error": null,
+          "sha256": "312fb0655a971f9b3ea39411a263eecffe78d69c70f27d407244577f3ec66bed"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-scholars",
+      "title": "AFRL Scholars Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/",
+          "error": null,
+          "sha256": "4f2d9fdb941174fe52c36275d61b9577d4461a256ef758915bdfa08b0789ddad"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "afrl-ssc-cgn",
+      "title": "AFRL Scholars at Space Systems Command (SSC/CGN), San Diego",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/locations/ssc-cgn/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/locations/ssc-cgn/",
+          "error": null,
+          "sha256": "30205ead9be9c3961e54f38c5ce83b2d8277e7d5739ec33bf6118c8d0b9484ce"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/dates/",
+          "error": null,
+          "sha256": "99e57adf1926337bfc12febf507e14518e662bf59fa8c0683b090f02eb483a6d"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/stipends/",
+          "error": null,
+          "sha256": "81fa2d64f152fb958bfff798d5aee96af7b3533efe7699dc9a622b3c36432cef"
+        },
+        {
+          "url": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://afrlscholars.usra.edu/scholarsprogram/eligibility/",
+          "error": null,
+          "sha256": "68a24d955dada5e8f28fcd3ba1f7511d8703588735d2a0e2b7116d58ebd1d209"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "anduril-coops-2027",
+      "title": "Anduril engineering co-ops, winter 2027",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.anduril.com/open-roles",
+          "httpStatus": 200,
+          "finalUrl": "https://www.anduril.com/open-roles",
+          "error": null,
+          "sha256": "bffeec0cbb87618f919f4768c224e51e45214c7590d9eaa48879b124655d63f3"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236565007",
+          "httpStatus": 200,
+          "finalUrl": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236565007",
+          "error": null,
+          "sha256": "6d4c107890797be8263ffcd90c324f10c466ce9b517a91266c9a09fd9a2663ad"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236563007",
+          "httpStatus": 200,
+          "finalUrl": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236563007",
+          "error": null,
+          "sha256": "df575193d4577160c7cb0cb26d7c6c50dd27ba7e3b9cc3063d28f9767bd6d404"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236589007",
+          "httpStatus": 200,
+          "finalUrl": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236589007",
+          "error": null,
+          "sha256": "a1eaf4d5b5fae92e34efd95c0406cf57ecc25d8ce4ab5d5bcae0169aee31a711"
+        },
+        {
+          "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236583007",
+          "httpStatus": 200,
+          "finalUrl": "https://job-boards.greenhouse.io/andurilindustries/jobs/5236583007",
+          "error": null,
+          "sha256": "c5e63e522f4d1ca8feaaebd146d462ccb7b8e692f457d5501a1153d8f818e5a5"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "anduril-internships",
+      "title": "Anduril Industries 2027 internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007",
+          "httpStatus": 200,
+          "finalUrl": "https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007",
+          "error": null,
+          "sha256": "01ae849233c54e712837998d2875f5b46a1ad4cf83a1c774058c85b594b0ef93"
+        },
+        {
+          "url": "https://www.anduril.com/early-careers",
+          "httpStatus": 200,
+          "finalUrl": "https://www.anduril.com/early-careers",
+          "error": null,
+          "sha256": "42a79e759988136dbf08867863649d835b9318a430ddf66357add50363f1f8bd"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arl-hbcumi-ecp",
+      "title": "DEVCOM ARL HBCU/MI Early Career Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://arl.devcom.army.mil/collaborate-with-us/opportunity/devcom-arl-hbcu-mi-early-career-program/",
+          "httpStatus": 200,
+          "finalUrl": "https://arl.devcom.army.mil/collaborate-with-us/opportunity/devcom-arl-hbcu-mi-early-career-program/",
+          "error": null,
+          "sha256": "bbadfd763e9c0fe19260819ed398291b46de7f23774e273dd002cf8d9b2dd04b"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arl-postdoc",
+      "title": "DEVCOM ARL Postdoctoral Fellowship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-postdoc.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-postdoc.htm",
+          "error": null,
+          "sha256": "9b6694f38ca46255bff031c130f833a341bc7a1b58acc1f4238c06ccd86fd3dd"
+        },
+        {
+          "url": "https://www.orau.org/ARLFellowship/applicants/eligibility.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://www.orau.org/ARLFellowship/applicants/eligibility.htm",
+          "error": null,
+          "sha256": "5894db7887f638b29c379dc200b6246cd2a6a18cefcfb06aea6ee74bca78deca"
+        },
+        {
+          "url": "https://www.orau.org/ARLFellowship/applicants/incentives.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://www.orau.org/ARLFellowship/applicants/incentives.htm",
+          "error": null,
+          "sha256": "b6efb534b74ee797ad6489418a0a0c52028ce571f3479820aca022e7362c62b2"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arl-rap-faculty",
+      "title": "DEVCOM Army Research Laboratory Faculty Fellowship (RAP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://orau.org/arlfellowship/fellowship-types/how-to-apply-faculty-fellow.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://orau.org/arlfellowship/fellowship-types/how-to-apply-faculty-fellow.htm",
+          "error": null,
+          "sha256": "3b953fbdfd86e3af46616333bab5f1629096761bfc378f3df88c3ce995ecbf5e"
+        },
+        {
+          "url": "https://orau.org/arlfellowship/applicants/incentives.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://orau.org/arlfellowship/applicants/incentives.htm",
+          "error": null,
+          "sha256": "b6efb534b74ee797ad6489418a0a0c52028ce571f3479820aca022e7362c62b2"
+        },
+        {
+          "url": "https://orau.org/arlfellowship/applicants/eligibility.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://orau.org/arlfellowship/applicants/eligibility.htm",
+          "error": null,
+          "sha256": "5894db7887f638b29c379dc200b6246cd2a6a18cefcfb06aea6ee74bca78deca"
+        },
+        {
+          "url": "https://orau.org/arlfellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://orau.org/arlfellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "error": null,
+          "sha256": "32c8ad368f6edd822535c40084870d226b2a3d2ef5e52491daedc870ed401d02"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arl-south",
+      "title": "ARL South summer students (Austin)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "error": null,
+          "sha256": "32c8ad368f6edd822535c40084870d226b2a3d2ef5e52491daedc870ed401d02"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arl-sse",
+      "title": "DEVCOM ARL Summer Student Experience",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "httpStatus": 200,
+          "finalUrl": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
+          "error": null,
+          "sha256": "32c8ad368f6edd822535c40084870d226b2a3d2ef5e52491daedc870ed401d02"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "arlut",
+      "title": "Applied Research Laboratories student jobs and research assistantships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.arlut.utexas.edu/students.shtml",
+          "httpStatus": 200,
+          "finalUrl": "https://www.arlut.utexas.edu/students.shtml",
+          "error": null,
+          "sha256": "7e3bd95e4f4b8263e1c34947b781c0b4b08d62586cc4d166f80b797ff04ca04e"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "army-hbcumi-grad",
+      "title": "Army HBCU/MI Research Teaming: graduate students",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://hbcumiresearch.army.mil/research-teaming-opportunities/graduate-students-and-doctoral-candidates/",
+          "httpStatus": 200,
+          "finalUrl": "https://hbcumiresearch.army.mil/research-teaming-opportunities/graduate-students-and-doctoral-candidates/",
+          "error": null,
+          "sha256": "591e3cfc02bb2c1e6af7b8dcdb0ff12320463197fd32a8aefab5066c3c3a92e3"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "ascendr-advising",
+      "title": "AscendR Opportunity Advising",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hsru.org/ascendr/advising",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/advising",
+          "error": null,
+          "sha256": "3234a623194085deeed246a9e98a835bb67db2dd19b75e4c88fe790731a31146"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "ascendr-fellowship",
+      "title": "AscendR Fellowship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hsru.org/ascendr/fellowship-funding-cycle",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/fellowship-funding-cycle",
+          "error": null,
+          "sha256": "01cd71ac1bf94949af3e565c8880bc632b6bada1953917776c910e84a0603e26"
+        },
+        {
+          "url": "https://www.hsru.org/ascendr/fellowship",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/fellowship",
+          "error": null,
+          "sha256": "b1a69413ae9ba0b5cdddf486a0b5b317ff970e4b17a343e3115e7d5db6b46403"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/62043e210bd315326d14dbab/6ad124526d29ca9dff9f61ab_ASCENDR%20Fellowship%20Program%20Application.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://cdn.prod.website-files.com/62043e210bd315326d14dbab/6ad124526d29ca9dff9f61ab_ASCENDR%20Fellowship%20Program%20Application.pdf",
+          "error": null,
+          "sha256": "5e5970d57c46e0910b27f5c96ac7d2e6a1729139c4e3b14650b2b3b42094daa9"
+        },
+        {
+          "url": "https://www.hsru.org/ascendr/fellowship-faqs",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/fellowship-faqs",
+          "error": null,
+          "sha256": "509b7f244e9191408f80731498e4825f2571ad0c5be862acbc084a9d6a3bba47"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "ascendr-research",
+      "title": "AscendR Research faculty grants",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hsru.org/ascendr/research-funding-cycle",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/research-funding-cycle",
+          "error": null,
+          "sha256": "60d0f577b7acdd5298e61e676c8f1ea518b956ebfae0d7e2da8a8ba61856cc45"
+        },
+        {
+          "url": "https://www.hsru.org/ascendr/research",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/research",
+          "error": null,
+          "sha256": "4a9876628aa30face4af9ce7357b32b3bd085af5e5abc6878e92c479c519bbb3"
+        },
+        {
+          "url": "https://www.hsru.org/ascendr/2027-28-rfp",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/2027-28-rfp",
+          "error": null,
+          "sha256": "17f929325ae43e97fe7871396d5a397f36457f5205d84e37446c820bc9303f58"
+        },
+        {
+          "url": "https://www.hsru.org/ascendr/research-faqs",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hsru.org/ascendr/research-faqs",
+          "error": null,
+          "sha256": "ed75d04b431f160acc7b4d50dd8f4b5adc811486ce10e60dea3dfee2d83f8290"
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/62043e210bd315326d14dbab/6ae511baf58d929792b1de47_ASCENDr_RFP_Addendum.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://cdn.prod.website-files.com/62043e210bd315326d14dbab/6ae511baf58d929792b1de47_ASCENDr_RFP_Addendum.pdf",
+          "error": null,
+          "sha256": "7398579767615e87b181706919f1524d5242b98e5a8d9bd83605aeef7e108869"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "bae-leap",
+      "title": "BAE Systems U.S. LEAP internships and co-ops",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://jobs.baesystems.com/global/en/studentsandgraduates",
+          "httpStatus": 200,
+          "finalUrl": "https://jobs.baesystems.com/global/en/studentsandgraduates",
+          "error": null,
+          "sha256": "506421e40263f19d62810e5321f75c2f3d06bebbfa5cabf8d5083c263cb5d600"
+        },
+        {
+          "url": "https://jobs.baesystems.com/global/en/faq",
+          "httpStatus": 200,
+          "finalUrl": "https://jobs.baesystems.com/global/en/faq",
+          "error": null,
+          "sha256": "0e8c6cc535866338547454e16dd3be3522d618f3d94bae0a9a82e95564f49729"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "boeing-spirit-defense-it-2027",
+      "title": "Boeing / Spirit Defense IT and cybersecurity internship, summer 2027",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-09",
+      "sourcesAttempted": [
+        {
+          "url": "https://jobs.boeing.com/job/wichita/spirit-defense-summer-2027-internship-program-paid-information-digital-technology-and-security-idt-/185/100378295744",
+          "httpStatus": 404,
+          "finalUrl": "https://jobs.boeing.com/job/wichita/spirit-defense-summer-2027-internship-program-paid-information-digital-technology-and-security-idt-/185/100378295744",
+          "error": null,
+          "sha256": "c69d7b94052ae6a30c72f8946c6574854b9456f5fbee13b4997e4f7724c63a3b"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "booz-summer-games",
+      "title": "Booz Allen Summer Games for defense and national-security technology",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.boozallen.com/careers/internships-and-early-careers.html",
+          "httpStatus": 200,
+          "finalUrl": "https://www.boozallen.com/careers/internships-and-early-careers.html",
+          "error": null,
+          "sha256": "c40d5eccdb608ef6ce942c3f22560551fd6e8140a045fde255b754400e563bec"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "caci-internships",
+      "title": "CACI national-security internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://careers.caci.com/intern",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.caci.com/intern",
+          "error": null,
+          "sha256": "b98a02f36ef5eca3d8ffcd0d27bad7bd8ad877a3b5161f069f0ec660c04b45f2"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "cyber-csa",
+      "title": "DoW Cyber Service Academy (CSA) Scholarship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.cloud.mil/Academic-Programs/DoW-Cyber-Service-Academy/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.cloud.mil/Academic-Programs/DoW-Cyber-Service-Academy/",
+          "error": null,
+          "sha256": "0208f7661b699702b72a5ec6c897eb644edc76eaae67b11bf226c7d7b43df6dd"
+        },
+        {
+          "url": "https://dowcio.war.gov/Portals/0/Documents/Announcement/CSA%20CIO%20Applicaton%20Announcement_Fall%202026-Spring%202027.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://dowcio.war.gov/Portals/0/Documents/Announcement/CSA%20CIO%20Applicaton%20Announcement_Fall%202026-Spring%202027.pdf",
+          "error": null,
+          "sha256": "df70ae6246e56d2566c0c61219e4c2824b039231b6d7a91149c50f49db8a3f8f"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "darpa-yfa",
+      "title": "DARPA Young Faculty Award (YFA 2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award",
+          "httpStatus": 200,
+          "finalUrl": "https://www.darpa.mil/work-with-us/communities/academia/young-faculty-award",
+          "error": null,
+          "sha256": "e6bf381766466b8fba61b8a0884f28e53a2f7eac036519bd7144a17673a0605f"
+        },
+        {
+          "url": "https://simpler.grants.gov/es/opportunity/e2105ef4-a8d8-4849-97ec-7d075ed72a0e",
+          "httpStatus": 200,
+          "finalUrl": "https://simpler.grants.gov/es/opportunity/e2105ef4-a8d8-4849-97ec-7d075ed72a0e",
+          "error": null,
+          "sha256": "8c989fbfddc0f363e45b2799493400eb509b69231d03695f334ae8cd5214b39e"
+        },
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/e2105ef4-a8d8-4849-97ec-7d075ed72a0e/attachments/95701f87-9d7e-4d1b-aa8b-1f2724d25c47/DARPARA2701.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://files.simpler.grants.gov/opportunities/e2105ef4-a8d8-4849-97ec-7d075ed72a0e/attachments/95701f87-9d7e-4d1b-aa8b-1f2724d25c47/DARPARA2701.pdf",
+          "error": null,
+          "sha256": "c19cb05698b1021c4612e6fd11a8d9205d7d07b73c380712467c851136f55c17"
+        },
+        {
+          "url": "https://www.darpa.mil/sites/default/files/attachment/2026-10/darpa-yfa-administrative-technical-faqs.pdf",
+          "httpStatus": 404,
+          "finalUrl": "https://www.darpa.mil/sites/default/files/attachment/2026-10/darpa-yfa-administrative-technical-faqs.pdf",
+          "error": null,
+          "sha256": "30d59c507a17f9ff6495c670bd47a13a3b7b4e8b2d66450ce95dd5d83eb5582a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "dctc-arizona",
+      "title": "Defense Civilian Training Corps at the University of Arizona",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://deanofstudents.arizona.edu/defense-civilian-training-corps-program",
+          "httpStatus": 200,
+          "finalUrl": "https://deanofstudents.arizona.edu/defense-civilian-training-corps-program",
+          "error": null,
+          "sha256": "f2a0ab5e1705afe8e6b211f4118d9bb7f5f4986932b69f5243c39fca93170dd9"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "devcom-internships",
+      "title": "Army DEVCOM internships and academic programs",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://devcom.army.mil/join-our-team/internships-and-other-programs/",
+          "httpStatus": 200,
+          "finalUrl": "https://devcom.army.mil/join-our-team/internships-and-other-programs/",
+          "error": null,
+          "sha256": "4dd9536a96482d7d7e96231bf3b52880ed495f62c97e6459e3ab0349abac161b"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "dow-muri-fy27",
+      "title": "DoW Multidisciplinary University Research Initiative (MURI, FY2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-department-war-multidisciplinary-research",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-department-war-multidisciplinary-research",
+          "error": null,
+          "sha256": "292e9ea74dc0ec723fb52219e3cdef9ca515cdba40b0be2671bbd200c7d711d3"
+        },
+        {
+          "url": "https://www.onr.navy.mil/assets/2026-09/FY27%20MURI%20NOFO_N0001426SF002.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/assets/2026-09/FY27%20MURI%20NOFO_N0001426SF002.pdf",
+          "error": null,
+          "sha256": "e03ada139921522c437d5e2083448fa201a9e55d7bf21716ddb033d7fccb92b8"
+        },
+        {
+          "url": "https://www.onr.navy.mil/assets/2026-10/FY27%20MURI%20NOFO_N0001426SF002_Amendment1.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/assets/2026-10/FY27%20MURI%20NOFO_N0001426SF002_Amendment1.pdf",
+          "error": null,
+          "sha256": "80d709e0d4ca185b86da9d2dd5fe8e8ceb9658afb14d2e7e7ae20b2a3f38f2dc"
+        },
+        {
+          "url": "https://www.onr.navy.mil/assets/2026-11/FY27%20MURI%20NOFO_N0001426SF002_%20Amendment2.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/assets/2026-11/FY27%20MURI%20NOFO_N0001426SF002_%20Amendment2.pdf",
+          "error": null,
+          "sha256": "82568caf9ee62fe4060407f283090fc1dd419d5d62ed40a906e23a61162d0dae"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "draper-internships",
+      "title": "Draper defense-research internships and co-ops",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.draper.com/education-programs/student-opportunities",
+          "httpStatus": 200,
+          "finalUrl": "https://www.draper.com/education-programs/student-opportunities",
+          "error": null,
+          "sha256": "7eac12265407bc9950b2f41d38b8ade4762643ab0a8309239cb4a7509be57ec6"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "draper-scholars",
+      "title": "Draper Scholars graduate fellowship, awaiting next cycle",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.draper.com/education-programs/draper-scholars-program",
+          "httpStatus": 200,
+          "finalUrl": "https://www.draper.com/education-programs/draper-scholars-program",
+          "error": null,
+          "sha256": "6b2a09898c89e9e1d2a5bf9d8667fbc41b32b36321a52cd3bcbe2041748cb16b"
+        },
+        {
+          "url": "https://www.draper.com/media-center/featured-stories/detail/25391/mentoring-the-engineers-of-the-future",
+          "httpStatus": 200,
+          "finalUrl": "https://www.draper.com/media-center/featured-stories/detail/25391/mentoring-the-engineers-of-the-future",
+          "error": null,
+          "sha256": "12aace018c6249f5b475e272049ee0610e91c22effb49adfb000dd1a65bcd4aa"
+        },
+        {
+          "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Open-to-all-Draper-Scholar-University-Partners/Draper-Scholar_JR003140",
+          "httpStatus": 200,
+          "finalUrl": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Open-to-all-Draper-Scholar-University-Partners/Draper-Scholar_JR003140",
+          "error": null,
+          "sha256": "de05cd9ac28ac1b3e4ae00f7d9a9d8cabba6dfdceac2b6b3f112ec0e7ac15a90"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "durip",
+      "title": "Defense University Research Instrumentation Program (DURIP, FY2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-department-war-dow-defense-university",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-department-war-dow-defense-university",
+          "error": null,
+          "sha256": "8e4027a71e4e4c3a5f9dd3a0723347b9553c0a1976836ad05a8b43b428ecf759"
+        },
+        {
+          "url": "https://www.onr.navy.mil/assets/2026-07/FY27%20DURIP%20NOFO_N0001426SF003.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/assets/2026-07/FY27%20DURIP%20NOFO_N0001426SF003.pdf",
+          "error": null,
+          "sha256": "c3bbb30fc17572118236cd88376461be3fc5c24f4e5b460be2078247b277ed01"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "erdc-cerl",
+      "title": "Construction Engineering Research Laboratory internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.zintellect.com/Opportunity/Details/ERDC-CERL-2026-0001",
+          "httpStatus": 200,
+          "finalUrl": "https://www.zintellect.com/Opportunity/Details/ERDC-CERL-2026-0001",
+          "error": null,
+          "sha256": "4d39a494d22d71f673e9e0ba020ab5274fcbea3721d8d0eaa3455f236503fbed"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "gdms-internships",
+      "title": "General Dynamics Mission Systems internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://gdmissionsystems.com/careers/students-and-recent-graduates",
+          "httpStatus": 403,
+          "finalUrl": "https://gdmissionsystems.com/careers/students-and-recent-graduates",
+          "error": null,
+          "sha256": "1f7528c5662712fb04bbf7a89e96cd26a20f6f2f9bc4e3fd19af1f9cb9d23d47"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "general-atomics",
+      "title": "General Atomics summer internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.ga.com/careers/early-career",
+          "httpStatus": 200,
+          "finalUrl": "https://www.ga.com/careers/early-career",
+          "error": null,
+          "sha256": "2c51fcde8b02d47faba066ead11891491fc3d59da7a9a7fd8bec282db06c5b69"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "hbcumi-intern",
+      "title": "DoW HBCU/TCU Summer Research Internship Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://dowhbcutcuinternship.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://dowhbcutcuinternship.com/",
+          "error": null,
+          "sha256": "a0013b4c2ffae3fd51ef7b8a8883d7773f21e3670146a87ef662d1df3e945093"
+        },
+        {
+          "url": "https://dowhbcutcuinternship.com/eligibility/",
+          "httpStatus": 200,
+          "finalUrl": "https://dowhbcutcuinternship.com/eligibility/",
+          "error": null,
+          "sha256": "9a53cc561329722ad28e5677bea37dbaa2357248a1104eb42ff58b458af141c9"
+        },
+        {
+          "url": "https://dowhbcutcuinternship.com/faqs/",
+          "httpStatus": null,
+          "finalUrl": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='dowhbcutcuinternship.com', port=443): Read timed out. (read timeout=20)",
+          "sha256": null
+        },
+        {
+          "url": "https://dowhbcutcuinternship.com/application-details-instructions/",
+          "httpStatus": 200,
+          "finalUrl": "https://dowhbcutcuinternship.com/application-details-instructions/",
+          "error": null,
+          "sha256": "e28ad5320e6d46a8d389d7b4aad8639c4c5089d300a9d981664149e3e0d46278"
+        },
+        {
+          "url": "https://dowhbcutcuinternship.com/about/",
+          "httpStatus": 200,
+          "finalUrl": "https://dowhbcutcuinternship.com/about/",
+          "error": null,
+          "sha256": "57d75ae14fe514fbdc102b752a2b3b7096d21519d36d5ed8b9c226d1f63cd238"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "hii-internships",
+      "title": "HII defense internships, shipbuilding and Mission Technologies",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hii.com/careers/students-early-career",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hii.com/careers/students-early-career",
+          "error": null,
+          "sha256": "9a8c31cdac181e23407cb4bba79ee29c044da815225c5ec652afa7a21dfdee92"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "hpcmp-fix",
+      "title": "HPCMP Faculty Immersion Experience (FIX)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hpc.mil/solution-areas/workforce-development",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hpc.mil/solution-areas/workforce-development",
+          "error": null,
+          "sha256": "e912ab512cd441e6c47002b0bc5c71ef574258230c1579b675d2200edee4d130"
+        },
+        {
+          "url": "https://www.zintellect.com/Opportunity/Details/HPCMP-FIX-2025",
+          "httpStatus": 200,
+          "finalUrl": "https://www.zintellect.com/Opportunity/Details/HPCMP-FIX-2025",
+          "error": null,
+          "sha256": "debb94e27fe40f898627325ccbafb0b8e9e7e1119e51d6d573c78f09a958a6fe"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "hpcmp-hip",
+      "title": "HPCMP High Performance Computing Internship Program (HIP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.hpc.mil/solution-areas/workforce-development",
+          "httpStatus": 200,
+          "finalUrl": "https://www.hpc.mil/solution-areas/workforce-development",
+          "error": null,
+          "sha256": "e912ab512cd441e6c47002b0bc5c71ef574258230c1579b675d2200edee4d130"
+        },
+        {
+          "url": "https://www.zintellect.com/Opportunity/Details/HPCMP-HIP-2026",
+          "httpStatus": 200,
+          "finalUrl": "https://www.zintellect.com/Opportunity/Details/HPCMP-HIP-2026",
+          "error": null,
+          "sha256": "67ca33c60f8f5e602ecdf5c6a6e871f2a14b47ad7a9f0e371b8c6438e64e8110"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "ic-postdoc",
+      "title": "Intelligence Community Postdoctoral Research Fellowship Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://orise.orau.gov/icpostdoc/",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/icpostdoc/",
+          "error": null,
+          "sha256": "b6bff08a9b6f32318d75bc0cc1025762c09777a3c53a19c1a529dc1f11c1e9c7"
+        },
+        {
+          "url": "https://orise.orau.gov/icpostdoc/postdoc-research/applicants.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/icpostdoc/postdoc-research/applicants.html",
+          "error": null,
+          "sha256": "de292a54bd1d1a9d6ee3f3be180c9e03fb5b69d14033840bba4eea79c8814d20"
+        },
+        {
+          "url": "https://orise.orau.gov/icpostdoc/postdoc-research/index.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/icpostdoc/postdoc-research/index.html",
+          "error": null,
+          "sha256": "a4498ae083f0ad17386f843e341263da94a971933ab13578be058a76e04cdc61"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "jhu-apl-defense-internships",
+      "title": "Johns Hopkins APL national-defense research internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://careers.jhuapl.edu/internships",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.jhuapl.edu/internships",
+          "error": null,
+          "sha256": "fb9bb9b1d5d1ef3fa727624c60c3826c9313a0d8647e1f96cbb20348057f1dd9"
+        },
+        {
+          "url": "https://careers.jhuapl.edu/jobs/60048?lang=en-us",
+          "httpStatus": 404,
+          "finalUrl": "https://careers.jhuapl.edu/jobs/60048?lang=en-us",
+          "error": null,
+          "sha256": "421abeb7d3221e0416330764c812759d0ab279ca71b32dd729789ab61e5a3d5c"
+        },
+        {
+          "url": "https://careers.jhuapl.edu/jobs/59759?lang=en-us",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.jhuapl.edu/jobs/59759?lang=en-us",
+          "error": null,
+          "sha256": "8b2c36541006a7bbdd70b03da1e5c3689c37004f7925fb4cb66b56cd199c62f9"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "l3harris-internships",
+      "title": "L3Harris defense internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://careers.l3harris.com/en/new-grads-and-interns",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.l3harris.com/en/new-grads-and-interns",
+          "error": null,
+          "sha256": "990b959fce3b82a69ade92eea6fee1ec4a2bd823a72b2af4e5af4299dc37a946"
+        },
+        {
+          "url": "https://careers.l3harris.com/en/job/canoga-park/mechanical-design-engineering-intern/4832/101000911872",
+          "httpStatus": 404,
+          "finalUrl": "https://careers.l3harris.com/en/job/canoga-park/mechanical-design-engineering-intern/4832/101000911872",
+          "error": null,
+          "sha256": "bfce30fd6d0f17b9086695f91025c0b172529858fe77d47de5bb5b48df78096a"
+        },
+        {
+          "url": "https://careers.l3harris.com/en/job/clifton/software-engineering-intern/4832/101278592912",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.l3harris.com/en/job/clifton/software-engineering-intern/4832/101278592912",
+          "error": null,
+          "sha256": "42e9d7953c93e94e09304f47f5df47f97de9839a791388ef226186a5aee4b063"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "lanl",
+      "title": "Los Alamos National Laboratory student programs",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/student-programs",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/student-programs",
+          "error": null,
+          "sha256": "a5b7bd44afc3f17d3e122fd427265f11164e2551322f2619ae44714283814f0f"
+        },
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/student-programs/undergrad",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/student-programs/undergrad",
+          "error": null,
+          "sha256": "0ace317d67b43fe8f76d5124b3e48ad36d4df7d65ef6cde2961fbd857305f077"
+        },
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/student-programs/graduate",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/student-programs/graduate",
+          "error": null,
+          "sha256": "b571bf3035cd54acc4122073e568c8a398f8467ecdc2f91dbd7572fbc87cfd21"
+        },
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/student-programs/faqs",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/student-programs/faqs",
+          "error": null,
+          "sha256": "7ddce582bf2034236322716a4ec525ddfe95db3666ed318ec77ec8a8cb547c0f"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "lanl-dynamics-school",
+      "title": "Los Alamos Dynamics Summer School",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-12",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/ladss",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/ladss",
+          "error": null,
+          "sha256": "4725242a092c9416b5a069b038d5c111a90730e0b71915e1701816dff8b8097c"
+        },
+        {
+          "url": "https://cdn.lanl.gov/files/ladss-faqs_6d089.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://cdn.lanl.gov/files/ladss-faqs_6d089.pdf",
+          "error": null,
+          "sha256": "9b41002a397ce3dd55ca9300eae15febd98633062a174114608f115314d10812"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "lanl-quantum-school",
+      "title": "Los Alamos Quantum Computing Summer School Fellowship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool",
+          "error": null,
+          "sha256": "436bb17cf66cad46b65fd1939e42911dccd914f1beec1152b40fe927572fe390"
+        },
+        {
+          "url": "https://academicjobsonline.org/ajo/jobs/33455",
+          "httpStatus": 200,
+          "finalUrl": "https://academicjobsonline.org/ajo/jobs/33455",
+          "error": null,
+          "sha256": "47bff3cf3dbf92b0867964db09cc1080cdd3b2aa40ace61a6339c9996bd8f424"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "lanl-remote-sensing-school",
+      "title": "Los Alamos Remote Sensing Summer School",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/remote-sensing",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/remote-sensing",
+          "error": null,
+          "sha256": "1c2b25a813a40ae8f93acd7bbf82f8f5e7a00b926b33e144475cfcc23751df5a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "llnl",
+      "title": "Lawrence Livermore National Laboratory computing summer internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://computing.llnl.gov/careers/interns",
+          "httpStatus": 200,
+          "finalUrl": "https://computing.llnl.gov/careers/interns",
+          "error": null,
+          "sha256": "a3ff227625d445cf9fe8d9cc5dcdcf801905ce6c21d2a2f6ae8ca89f4da0b707"
+        },
+        {
+          "url": "https://www.llnl.gov/join-our-team/careers/events-resources#faq",
+          "httpStatus": 200,
+          "finalUrl": "https://www.llnl.gov/join-our-team/careers/events-resources#faq",
+          "error": null,
+          "sha256": "3874b5f6d5f3f66802c57862af2bbd4c056fadc3c02f2cd9fc83eda522e45eb7"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "lockheed-internships",
+      "title": "Lockheed Martin defense internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.lockheedmartin.com/en-us/careers/candidates/students-early-careers/internships.html",
+          "httpStatus": 200,
+          "finalUrl": "https://www.lockheedmartin.com/en-us/careers/candidates/students-early-careers/internships.html",
+          "error": null,
+          "sha256": "e045908db74993274c440f69629ccf53ec6d0b48196be4435f094961aca81e8b"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "mit-lincoln-summer",
+      "title": "MIT Lincoln Laboratory Summer Research Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.ll.mit.edu/careers/student-opportunities/summer-research-program",
+          "httpStatus": 200,
+          "finalUrl": "https://www.ll.mit.edu/careers/student-opportunities/summer-research-program",
+          "error": null,
+          "sha256": "5770163026673b2b185233003d7e8fdd24b3506b58cbf160b01f96cf78ba3a6a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "mitre-national-security-intern",
+      "title": "MITRE National Security Intern Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://careers.mitre.org/us/en/national-security-intern",
+          "httpStatus": 200,
+          "finalUrl": "https://careers.mitre.org/us/en/national-security-intern",
+          "error": null,
+          "sha256": "2a009a7c3f2755ed6520a52f798f0a1db94e410581cb907e6554afa469bba599"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "navsea-neec",
+      "title": "Naval Engineering Education Consortium (NEEC) faculty-student research",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://simpler.grants.gov/opportunity/318542ce-ac54-464c-91aa-cf525d3c36d5",
+          "httpStatus": 200,
+          "finalUrl": "https://simpler.grants.gov/opportunity/318542ce-ac54-464c-91aa-cf525d3c36d5",
+          "error": null,
+          "sha256": "9c571dd9dd98a2d4c786bb178101a8733d641dc884ea929f68e265e068714637"
+        },
+        {
+          "url": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Carderock/STEM/Internships-University-Engagement/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Carderock/STEM/Internships-University-Engagement/",
+          "error": null,
+          "sha256": "099b3c05518b390cc321e095d5c692d7ee98798064699a2628799adf55bb4f60"
+        },
+        {
+          "url": "https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Phildelphia/Student_Programs_and_Scholarship_Overview.pdf?ver=Nl8JYIoeZ2TjZx2iM_j10A%3D%3D",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navsea.navy.mil/Portals/103/Documents/NSWC_Phildelphia/Student_Programs_and_Scholarship_Overview.pdf?ver=Nl8JYIoeZ2TjZx2iM_j10A%3D%3D",
+          "error": null,
+          "sha256": "a19c843109f526b4ddd9f3e9ea41bbaf1a0cc8f34651e14be8df21e35c00e215"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nawcad-ssep",
+      "title": "NAWCAD STEM Student Employment Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navair.navy.mil/nawcad/undergrad",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navair.navy.mil/nawcad/undergrad",
+          "error": null,
+          "sha256": "f5f955005cf44b26f17bb338305574bd3eaff17795449702ceb9f3da622fe116"
+        },
+        {
+          "url": "https://www.navair.navy.mil/nawcad/graduates",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navair.navy.mil/nawcad/graduates",
+          "error": null,
+          "sha256": "93e81731d6fc6e79d27172a6626b3a13583b748f78ca2f0b50ab6a015ee46a0f"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nawctsd",
+      "title": "NAWC Training Systems Division (NREIP host)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nawcwd",
+      "title": "NAWC Weapons Division student programs",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navair.navy.mil/nawcwd/now_hiring",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navair.navy.mil/nawcwd/now_hiring",
+          "error": null,
+          "sha256": "a6d929117d5ac51560b2a8489c901bf3c068b4678da6ffb6d42914c2924926a9"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "ndseg",
+      "title": "NDSEG Fellowship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://ndseg.sysplus.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://ndseg.sysplus.com/",
+          "error": null,
+          "sha256": "fa71e192303a98a869163ceeb4ddadcf52819b7df9dccddb40084bed6134010e"
+        },
+        {
+          "url": "https://ndseg.sysplus.com/NDSEG/Applicants/How-to-Apply",
+          "httpStatus": 200,
+          "finalUrl": "https://ndseg.sysplus.com/NDSEG/Applicants/How-to-Apply",
+          "error": null,
+          "sha256": "21dd35fffa3e9398b7eb5ac97d04d010d385b68341b8bdec9a570af035793b9d"
+        },
+        {
+          "url": "https://ndseg.sysplus.com/NDSEG/Fellows/Tuition-Fees-Benefits",
+          "httpStatus": 200,
+          "finalUrl": "https://ndseg.sysplus.com/NDSEG/Fellows/Tuition-Fees-Benefits",
+          "error": null,
+          "sha256": "9f081377604057d5e3adf60f333309044c143b3b642ba147da3dd4d3546e7fbc"
+        },
+        {
+          "url": "https://ndseg.sysplus.com/NDSEG/about/eligibility",
+          "httpStatus": 200,
+          "finalUrl": "https://ndseg.sysplus.com/NDSEG/about/eligibility",
+          "error": null,
+          "sha256": "e7e8e34b091b4de8d172d2a2c731fd39f82ce405a73f66c20258abfb6a12d271"
+        },
+        {
+          "url": "https://ndseg.sysplus.com/NDSEG/Fellows/Stipends-Travel",
+          "httpStatus": 200,
+          "finalUrl": "https://ndseg.sysplus.com/NDSEG/Fellows/Stipends-Travel",
+          "error": null,
+          "sha256": "cad3a8beea2ad243b9d21001eadffccb5b9cfb8ba55a13b0c8643658987dd6be"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nhrc-san-diego",
+      "title": "Naval Health Research Center, San Diego (NREIP host)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "niwc-pacific",
+      "title": "NIWC Pacific student internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.niwcpacific.navy.mil/Connect/Internships-Externships-Student-Employment/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.niwcpacific.navy.mil/Connect/Internships-Externships-Student-Employment/",
+          "error": null,
+          "sha256": "0a7a1d28ace67be32509f55ef67220d23376aba795be96de8a697b8653550e31"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nmsu-crew",
+      "title": "NMSU PSL, Classified Ready Employee Workforce (CREW)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://psl.nmsu.edu/student-programs/crew.html",
+          "httpStatus": 200,
+          "finalUrl": "https://psl.nmsu.edu/student-programs/crew.html",
+          "error": null,
+          "sha256": "897d58772c32c406ac9de7505d6be9e75f316016c3a2700bfc0dd1e64cbfdf74"
+        },
+        {
+          "url": "https://psl.nmsu.edu/news/2025/crew-program-prepares-nmsu-students-for-national-security-careers.html",
+          "httpStatus": 200,
+          "finalUrl": "https://psl.nmsu.edu/news/2025/crew-program-prepares-nmsu-students-for-national-security-careers.html",
+          "error": null,
+          "sha256": "7455abab99fbfb1301583ae8ca3185a7daa4a960319c8342af9cdee769cfa822"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nnss",
+      "title": "Nevada National Security Site student program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://nnss.gov/careers/student-programs/",
+          "httpStatus": 200,
+          "finalUrl": "https://nnss.gov/careers/student-programs/",
+          "error": null,
+          "sha256": "4bd63238b48ed802b0fc150b1f0525185d75f5e35a8f511421c57b178df4093a"
+        },
+        {
+          "url": "https://nnss.gov/careers/student-programs/eligibility-and-application-information/",
+          "httpStatus": 200,
+          "finalUrl": "https://nnss.gov/careers/student-programs/eligibility-and-application-information/",
+          "error": null,
+          "sha256": "0d81d0c011faa5e55f4d918497a1211c63095e7e5476996af2c52463c7eabc68"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "northrop",
+      "title": "Northrop Grumman summer internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.northropgrumman.com/careers/internships-at-northrop-grumman",
+          "httpStatus": 200,
+          "finalUrl": "https://www.northropgrumman.com/careers/internships-at-northrop-grumman",
+          "error": null,
+          "sha256": "891584b19d783b807dc49616bf92792104a0bfccedcb7a959ba922fd7c7b9cc6"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nps-monterey",
+      "title": "Naval Postgraduate School internships (NREIP host)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://nps.edu/web/stem/college",
+          "httpStatus": 200,
+          "finalUrl": "https://nps.edu/web/stem/college",
+          "error": null,
+          "sha256": "03a84e8a2361be54d0bcc765560f333bea4b718dbd586154ed086791f2b8c741"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        },
+        {
+          "url": "https://nps.edu/documents/104899935/0/2027+faculty+mentors+at+NPS+-+NREIP+and+SEAP.pdf/00bdc0e7-e385-cba2-7abd-400af9e65df4?t=1795028092249",
+          "httpStatus": 200,
+          "finalUrl": "https://nps.edu/documents/104899935/0/2027+faculty+mentors+at+NPS+-+NREIP+and+SEAP.pdf/00bdc0e7-e385-cba2-7abd-400af9e65df4?t=1795028092249",
+          "error": null,
+          "sha256": "5409085def1d70715f48b6549362f2bfb229a2cb8945d5641cdcb67ea81a281d"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nrc-rap",
+      "title": "NRC Research Associateship Programs",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.nationalacademies.org/programs/PGA-FP-18-P-23/application-process",
+          "httpStatus": 403,
+          "finalUrl": "https://www.nationalacademies.org/programs/PGA-FP-18-P-23/application-process",
+          "error": null,
+          "sha256": "9a05b86072809c11694b7e076da6e1acb5933cb82fa40cb679a0cc4d5a117331"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nreip",
+      "title": "Naval Research Enterprise Internship Program (NREIP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nsa-summer-internships",
+      "title": "NSA Summer Internships (Summer 2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.nsa.gov/Careers/Student-Programs/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.nsa.gov/Careers/Student-Programs/",
+          "error": null,
+          "sha256": "3a560ebf748d0934a0fef56a735557b7c282c425dcf6323c8c5171e7db5bfe0f"
+        },
+        {
+          "url": "https://media.defense.gov/2026/Aug/12/2003981280/-1/-1/0/NSACAREERS_SUMMERINTERNSHIPGUIDE.PDF",
+          "httpStatus": 200,
+          "finalUrl": "https://media.defense.gov/2026/Aug/12/2003981280/-1/-1/0/NSACAREERS_SUMMERINTERNSHIPGUIDE.PDF",
+          "error": null,
+          "sha256": "69c800cee1eda92a64a9d52b94fe8cb148a30565fa404580720ade3f3025df24"
+        },
+        {
+          "url": "https://www.nsa.gov/Careers/Frequently-Asked-Questions/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.nsa.gov/Careers/Frequently-Asked-Questions/",
+          "error": null,
+          "sha256": "6d4ac35c36617c098d1ee0136a9e39c10d985c125dcf1cd83c359cd717bf9858"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nswc-corona",
+      "title": "NSWC Corona Division (NREIP host)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nswc-port-hueneme",
+      "title": "NSWC Port Hueneme Division (NREIP host)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Port-Hueneme/Career-Opportunities/Internship-and-Scholarship-Opportunities/ONR-NREIP/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Port-Hueneme/Career-Opportunities/Internship-and-Scholarship-Opportunities/ONR-NREIP/",
+          "error": null,
+          "sha256": "cdcea663fa597b2557c4445967a0fa001c830595dbe28bea2bbbbda689bda8c5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/labs/",
+          "error": null,
+          "sha256": "d6b52670665bf41cfdd9ea957e65546720b903cd82efed1a874972f2e92274c1"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/",
+          "error": null,
+          "sha256": "28e503b1d465d697b6f4b604a235715099235b5da9d0724e612b8b7e9c93e2a5"
+        },
+        {
+          "url": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.navalsteminterns.us/internships/nreip/faqs/",
+          "error": null,
+          "sha256": "43c056b1ef4433411f4c8c415068157f1fd2bf70eb3ef164b342db62ae35093c"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nswc-port-hueneme-ssep",
+      "title": "NSWC Port Hueneme STEM Student Employment Program (SSEP)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Port-Hueneme/Career-Opportunities/Internship-and-Scholarship-Opportunities/SSEP/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Port-Hueneme/Career-Opportunities/Internship-and-Scholarship-Opportunities/SSEP/",
+          "error": null,
+          "sha256": "992df2dfc419a1e511fe238ab2be342ae0fa7836cd97e7b5397ec45cc7c5ac1a"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "onr-sabbatical",
+      "title": "ONR Sabbatical Leave Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://onroutreach-summer-faculty-research-sabbatical.com/sabbatical-leave-program/",
+          "httpStatus": 200,
+          "finalUrl": "https://onroutreach-summer-faculty-research-sabbatical.com/sabbatical-leave-program/",
+          "error": null,
+          "sha256": "d23997934b4f6b660cae1c5a5b1d152a1ba267daec233cf5beebf31ecf0ee691"
+        },
+        {
+          "url": "https://onroutreach-summer-faculty-research-sabbatical.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://onroutreach-summer-faculty-research-sabbatical.com/",
+          "error": null,
+          "sha256": "0193100d3da0c6473c39206e5f92ee24f00198e90b038a584c344437cc7dba5f"
+        },
+        {
+          "url": "https://www.niwcpacific.navy.mil/Connect/STEM-Main-Page-NEW/STEM-University-Engagement/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.niwcpacific.navy.mil/Connect/STEM-Main-Page-NEW/STEM-University-Engagement/",
+          "error": null,
+          "sha256": "e58f0805627424f25222ab7091ebabb4037ef2621c7ee4c282d1a721ffa0015b"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "onr-sfrp",
+      "title": "ONR Summer Faculty Research Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://onroutreach-summer-faculty-research-sabbatical.com/summer-faculty-research-program/",
+          "httpStatus": 200,
+          "finalUrl": "https://onroutreach-summer-faculty-research-sabbatical.com/summer-faculty-research-program/",
+          "error": null,
+          "sha256": "f06241c9ee00c5ac87f6af5a608f212cb2479e8dfb59cdbdb2202a35f61cf306"
+        },
+        {
+          "url": "https://www.niwcpacific.navy.mil/Connect/STEM-Main-Page-NEW/STEM-University-Engagement/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.niwcpacific.navy.mil/Connect/STEM-Main-Page-NEW/STEM-University-Engagement/",
+          "error": null,
+          "sha256": "e58f0805627424f25222ab7091ebabb4037ef2621c7ee4c282d1a721ffa0015b"
+        },
+        {
+          "url": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Carderock/STEM/Internships-University-Engagement/",
+          "httpStatus": 403,
+          "finalUrl": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Carderock/STEM/Internships-University-Engagement/",
+          "error": null,
+          "sha256": "099b3c05518b390cc321e095d5c692d7ee98798064699a2628799adf55bb4f60"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "onr-yip",
+      "title": "ONR Young Investigator Program (FY2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-young-investigator-program-yip",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/work-with-us/funding-opportunities/fiscal-year-fy-2027-young-investigator-program-yip",
+          "error": null,
+          "sha256": "12f9c5c93728a9f7be6b98058d377d3c2b592cd71bd2816f27ea1a6b4bca6d3d"
+        },
+        {
+          "url": "https://www.onr.navy.mil/assets/2026-08/FY27-YIP-NOFO-N0001426SF004.pdf",
+          "httpStatus": 200,
+          "finalUrl": "https://www.onr.navy.mil/assets/2026-08/FY27-YIP-NOFO-N0001426SF004.pdf",
+          "error": null,
+          "sha256": "493ba187f893eb4dce372d32bb38f20b1a509e17d578ec35d39c75f59d8ac954"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "peraton-internships",
+      "title": "Peraton national-security internships and co-ops",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.careers.peraton.com/students-early-career",
+          "httpStatus": 200,
+          "finalUrl": "https://www.careers.peraton.com/students-early-career",
+          "error": null,
+          "sha256": "3ef21c5778d26ad2623dec9318c1e05a133bc53f86ed27e7d42f820466410680"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "picatinny",
+      "title": "DEVCOM Armaments Center student programs (Picatinny Arsenal)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://ac.devcom.army.mil/people-careers/",
+          "httpStatus": 200,
+          "finalUrl": "https://ac.devcom.army.mil/people-careers/",
+          "error": null,
+          "sha256": "734723f3522624a0ddb4b3a05f78eaf05c55dcefdb01a918a857a9c8202674ec"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "rtx-tucson",
+      "title": "RTX Raytheon internships in Tucson",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://careers.rtx.com/global/en/internship-search-results",
+          "httpStatus": 403,
+          "finalUrl": "https://careers.rtx.com/global/en/internship-search-results",
+          "error": null,
+          "sha256": "6832cf84a41d2430d139d13c342d499c033a11ad25fa1082c84f13b625b151a8"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "sandia",
+      "title": "Sandia National Laboratories internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.sandia.gov/careers/careers/students-and-postdocs/internships-co-ops/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.sandia.gov/careers/careers/students-and-postdocs/internships-co-ops/",
+          "error": null,
+          "sha256": "ac8b3dde3d7abe053810d9a4e59c9ef9ea60669ebb16a010dffbb69a58a8757f"
+        },
+        {
+          "url": "https://sandia.jobs/job-family/student/jobs/",
+          "httpStatus": 200,
+          "finalUrl": "https://sandia.jobs/job-family/student/jobs/",
+          "error": null,
+          "sha256": "df912496f9d72de37b9f0916e6de42661dbde06509367c740c52a8cfda6408d1"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "scale",
+      "title": "SCALE Microelectronics Research and Career Pathways",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.scale4me.org/students",
+          "httpStatus": 200,
+          "finalUrl": "https://www.scale4me.org/students",
+          "error": null,
+          "sha256": "500a88bbd9ac363b33f9aece2cb235ae119bb86cac96a7f5de394ae4b3e5e62a"
+        },
+        {
+          "url": "https://www.scale4me.org/about",
+          "httpStatus": 200,
+          "finalUrl": "https://www.scale4me.org/about",
+          "error": null,
+          "sha256": "b15b952530e14ef2412f81b64d9c3847ff29fe211029dd691601aa7cd26f245c"
+        },
+        {
+          "url": "https://www.scale4me.org/partners",
+          "httpStatus": 200,
+          "finalUrl": "https://www.scale4me.org/partners",
+          "error": null,
+          "sha256": "c36595c693838f294c218f42461c157322a0825ec76735e4ae2d59e0b2743c39"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "shield-ai-software-2027",
+      "title": "Shield AI software engineering internship, summer 2027",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010",
+          "httpStatus": 404,
+          "finalUrl": "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010",
+          "error": null,
+          "sha256": "83a34097c3e4aaff6c2840767c677d1c883aa5a418f60725d6e67b0d391c407e"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "smart",
+      "title": "SMART Scholarship for Service",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.smartscholarship.org/smart/en",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smartscholarship.org/smart/en",
+          "error": null,
+          "sha256": "5afc94b2c84bc8f8929c66c53d4252b209bb97942b4641e507de28a00326adea"
+        },
+        {
+          "url": "https://www.smartscholarship.org/smart/en?id=smart_eligibility",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smartscholarship.org/smart/en?id=smart_eligibility",
+          "error": null,
+          "sha256": "c061864fc7d2e5c367278621bfecd336c888e9d09ee194565b57369e26762da4"
+        },
+        {
+          "url": "https://www.smartscholarship.org/smart/en?id=kb_article&sys_id=0383c5d6db2a03006bb8f4b40f961956",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smartscholarship.org/smart/en?id=kb_article&sys_id=0383c5d6db2a03006bb8f4b40f961956",
+          "error": null,
+          "sha256": "9c897a32a2f90e5bb28a4a0766b8114709265c32d4b0255b32daec1a6112187d"
+        },
+        {
+          "url": "https://www.smartscholarship.org/smart/en?id=kb_article&sys_id=84f05b02db5ac3006bb8f4b40f9619cc",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smartscholarship.org/smart/en?id=kb_article&sys_id=84f05b02db5ac3006bb8f4b40f9619cc",
+          "error": null,
+          "sha256": "2e7b46305f9cbc5add4735d459c05d1cd7bb05f98692ec89f73aa717bd625b3e"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "smart-webinars",
+      "title": "SMART application webinars and tips",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.smartscholarship.org/smart/en?id=smart_videos",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smartscholarship.org/smart/en?id=smart_videos",
+          "error": null,
+          "sha256": "9eb7715f845a64bde0ecbf38c002cac7fb2a34c9026e382d99b6fa6437638ebe"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "smdc-stem-internship",
+      "title": "Army SMDC Technical Center STEM Internship (Summer 2027)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.smdcsteminternships.com/apply/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smdcsteminternships.com/apply/",
+          "error": null,
+          "sha256": "77cf353efb51f402d7b4064bfa2e41d3e4a51c579889e72e7a76e6628d754c03"
+        },
+        {
+          "url": "https://www.smdcsteminternships.com/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.smdcsteminternships.com/",
+          "error": null,
+          "sha256": "d99865ab378d8f1dd0c7f9242d8b08add7eca7690782404af629aed554a6cbf8"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "snc-internships",
+      "title": "SNC aerospace and national-security internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.sncorp.com/careers/students-early-career",
+          "httpStatus": 200,
+          "finalUrl": "https://www.sncorp.com/careers/students-early-career",
+          "error": null,
+          "sha256": "0778e0cffc4dfdf55ee595349d2c7dea47cecd160faaa910aba2deb62b4abef2"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "snc-stem-scholarship",
+      "title": "SNC STEM Scholarship",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://scholarshipamerica.org/scholarship/snc/",
+          "httpStatus": 200,
+          "finalUrl": "https://scholarshipamerica.org/scholarship/snc/",
+          "error": null,
+          "sha256": "4deb859d16fa673a1179d04ee59e20a1fa3115cc2eb8e5432bc2248c76e76e81"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "swe-rtx-scholarship",
+      "title": "SWE RTX Scholarship, awaiting next cycle",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://swe.org/scholarships/swe-rtx-scholarship/",
+          "httpStatus": 200,
+          "finalUrl": "https://swe.org/scholarships/swe-rtx-scholarship/",
+          "error": null,
+          "sha256": "508067d36d54fc12aad67c650b83fd39b2e7a2766dc1504077cb1d1a9bda23cf"
+        },
+        {
+          "url": "https://swe.org/scholarships-overview/",
+          "httpStatus": 200,
+          "finalUrl": "https://swe.org/scholarships-overview/",
+          "error": null,
+          "sha256": "c5158cc77476162b7e5999ae65ac7460fef57b8ca68beda11ae7406d68bce870"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "swri",
+      "title": "Southwest Research Institute summer internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.swri.org/careers/interns",
+          "httpStatus": 200,
+          "finalUrl": "https://www.swri.org/careers-page/interns",
+          "error": null,
+          "sha256": "caa71d230e40b2c46af9966871300c09ce4859554155da91017fa932a85119ae"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "textron-systems-internships",
+      "title": "Textron Systems defense internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-30",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.textronsystems.com/careers/student-candidates",
+          "httpStatus": null,
+          "finalUrl": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='www.textronsystems.com', port=443): Read timed out. (read timeout=20)",
+          "sha256": null
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "uc-ppfp-national-labs",
+      "title": "UC President’s Postdoctoral Fellowship, National Laboratories",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://ppfp.ucop.edu/info/how-to-apply/",
+          "httpStatus": 200,
+          "finalUrl": "https://ppfp.ucop.edu/info/how-to-apply/",
+          "error": null,
+          "sha256": "e86bd6ef71a6cb0cf7a6c2ea76c2c1fa5f0d93be5b446b01061696fb312f49ca"
+        },
+        {
+          "url": "https://ppfp.ucop.edu/info/about/partnerships.html",
+          "httpStatus": 200,
+          "finalUrl": "https://ppfp.ucop.edu/info/about/partnerships.html",
+          "error": null,
+          "sha256": "748c4b938c331a06ae406583531aa4ffbeed9053776d13dd929a826213541b13"
+        },
+        {
+          "url": "https://ppfp.ucop.edu/info/how-to-apply/applicant-faqs.html",
+          "httpStatus": 200,
+          "finalUrl": "https://ppfp.ucop.edu/info/how-to-apply/applicant-faqs.html",
+          "error": null,
+          "sha256": "505ad10d02186d4c83c2cb577fc73b998bab35036517077b22e3ecce0ad443e8"
+        },
+        {
+          "url": "https://ppfp.ucop.edu/info/how-to-apply/terms_of_award.html",
+          "httpStatus": 200,
+          "finalUrl": "https://ppfp.ucop.edu/info/how-to-apply/terms_of_award.html",
+          "error": null,
+          "sha256": "95970e20b7c931581fb8802489434a956f5460c199bb2741dd6dc361a239fdf2"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "usaisr",
+      "title": "Army Institute of Surgical Research summer research",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://usaisr.health.mil/index.cfm/join/students",
+          "httpStatus": 200,
+          "finalUrl": "https://usaisr.health.mil/index.cfm/join/students",
+          "error": null,
+          "sha256": "ce323cb83748c48359632ed3c679647e481b1d6760e5dd2f27edcfd296582ba8"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "usc-ict-summer",
+      "title": "USC Institute for Creative Technologies Summer Research Program",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://ict.usc.edu/careers/internships/",
+          "httpStatus": 200,
+          "finalUrl": "https://ict.usc.edu/careers/internships/",
+          "error": null,
+          "sha256": "914dc0d0001869906f82c6729288bb3617eb4c864d7521c513e6add031ed99b7"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "viceroy-scholars",
+      "title": "VICEROY Scholars MAVEN and ENVOY Internships",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.viceroyscholars.org/viceroy-scholars-internship-program/",
+          "httpStatus": null,
+          "finalUrl": null,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='www.viceroyscholars.org', port=443): Read timed out. (read timeout=20)",
+          "sha256": null
+        },
+        {
+          "url": "https://www.viceroyscholars.org/viceroy-faqs/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.viceroyscholars.org/viceroy-faqs/",
+          "error": null,
+          "sha256": "9b562c857cc8d491f05d0b6f9a7aa7c8a59b08c7b6af844a78db39fb6c647c13"
+        },
+        {
+          "url": "https://www.viceroyscholars.org/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.viceroyscholars.org/",
+          "error": null,
+          "sha256": "25fe01bd0d63e3d1e7d728a493cf49de3e0a7d98898ab2bd1953359dd5a85169"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "wsmr",
+      "title": "Test Resource Management Center (TRMC) internships at DoW test ranges",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-10-05",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.asrcfederal.com/trmc-internships/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.asrcfederal.com/trmc-internships/",
+          "error": null,
+          "sha256": "91aaf5db486c99e5a4884f68baf54cee160ba297ea4b8215c410e60a9f9044db"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nnsa-stockpile-science-fellowship",
+      "title": "DOE NNSA Stockpile Science Graduate Fellowship (SSGF)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.krellinst.org/ssgf/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/ssgf/",
+          "error": null,
+          "sha256": "1f11d390726d3a6fc04cb6cc0582b966a1733c322ee348d358d18d22ac26685a"
+        },
+        {
+          "url": "https://www.krellinst.org/ssgf/how-apply",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/ssgf/how-apply",
+          "error": null,
+          "sha256": "70091d5dd408bf559e48b7f4516adfde15803deece76c3e93c495c3589236310"
+        },
+        {
+          "url": "https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/benefits-opportunities",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/benefits-opportunities",
+          "error": null,
+          "sha256": "1057a868507d15c038e97a8f900e5bf13823065f6e53c37e38254d3157aad7f3"
+        },
+        {
+          "url": "https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/eligibility-program-requirements",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/ssgf/about-doe-nnsa-ssgf/eligibility-program-requirements",
+          "error": null,
+          "sha256": "5ea027b614b97180720cf5cbbfb593028dc11d7a09405de7c6493b7ab43987ef"
+        },
+        {
+          "url": "https://www.krellinst.org/ssgf/how-apply/frequently-asked-questions",
+          "httpStatus": 403,
+          "finalUrl": "https://www.krellinst.org/ssgf/how-apply/frequently-asked-questions",
+          "error": null,
+          "sha256": "71b302afa836f0b6fb27c13e82cf239ba7f392b39020d1db7fba96f71ac0546d"
+        },
+        {
+          "url": "https://www.krellinst.org/ssgf/doe-lab-practicum",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/ssgf/doe-lab-practicum",
+          "error": null,
+          "sha256": "fb8c5301916a11cb72682918af8d9a0b836bdac0eddc1e8778766a2a960f9902"
+        },
+        {
+          "url": "https://ssgf.krellinst.org/application/faq",
+          "httpStatus": 200,
+          "finalUrl": "https://ssgf.krellinst.org/application/faq",
+          "error": null,
+          "sha256": "1a039b0a886f2c63df8f47e793dd4ac14798fa0e72169276d3228ddf39245c14"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nnsa-laboratory-residency-fellowship",
+      "title": "DOE NNSA Laboratory Residency Graduate Fellowship (LRGF)",
+      "outcome": "partial",
+      "verifiedDateRetained": "2026-11-16",
+      "sourcesAttempted": [
+        {
+          "url": "https://www.krellinst.org/lrgf/",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/lrgf/",
+          "error": null,
+          "sha256": "22d71d25abc0f99f06de70f93a5f6219f1de49d27b73c34927714ae89e42fa21"
+        },
+        {
+          "url": "https://www.krellinst.org/lrgf/how-apply",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/lrgf/how-apply",
+          "error": null,
+          "sha256": "8a37a13de42982a7a150f2c1869e0e871e83f0526da07b9e694e753b375a4304"
+        },
+        {
+          "url": "https://www.krellinst.org/lrgf/about-doe-nnsa-lrgf/benefits-opportunities",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/lrgf/about-doe-nnsa-lrgf/benefits-opportunities",
+          "error": null,
+          "sha256": "082a28a1dde8251a00c39f47039e5469e4ec925599efaf97f5c3d79a1e4f1141"
+        },
+        {
+          "url": "https://www.krellinst.org/lrgf/about-doe-nnsa-lrgf/eligibility-program-requirements",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/lrgf/about-doe-nnsa-lrgf/eligibility-program-requirements",
+          "error": null,
+          "sha256": "f3a84b195249ea311d3e8cf55acd8a4518e399ce90db8f4f83def0056cadfdf6"
+        },
+        {
+          "url": "https://www.krellinst.org/lrgf/doe-lab-residency",
+          "httpStatus": 200,
+          "finalUrl": "https://www.krellinst.org/lrgf/doe-lab-residency",
+          "error": null,
+          "sha256": "9d1b8dfaacd8b413c49f074f6eb8651ccea4887f28c473beb49521dc3fdf493e"
+        },
+        {
+          "url": "https://lrgf.krellinst.org/application/faq",
+          "httpStatus": 200,
+          "finalUrl": "https://lrgf.krellinst.org/application/faq",
+          "error": null,
+          "sha256": "cb8e79d4dd462dcbcab3fdefef3ec7da942aea2248456543027bb2cfa44435d3"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nnsa-graduate-fellowship",
+      "title": "NNSA Graduate Fellowship Program (NGFP), next cycle awaited",
+      "outcome": "partial",
+      "verifiedDateRetained": null,
+      "sourcesAttempted": [
+        {
+          "url": "https://www.pnnl.gov/projects/ngfp",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pnnl.gov/projects/ngfp",
+          "error": null,
+          "sha256": "b67ee12dc9f8ac3b91e9daf9abdddd0e7031427bf5b4548dcdede4c385f0d3ae"
+        },
+        {
+          "url": "https://www.pnnl.gov/projects/ngfp/apply",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pnnl.gov/projects/ngfp/apply",
+          "error": null,
+          "sha256": "e326f0fa7f5b2c05ca529361836d1dca6e809142a631e587e850fcea2bf8b3e8"
+        },
+        {
+          "url": "https://www.pnnl.gov/projects/ngfp/benefits",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pnnl.gov/projects/ngfp/benefits",
+          "error": null,
+          "sha256": "a62f638b183dde4823499b3e6e98ed2dd433a8e82d1b1dca4e5941eb8e3db884"
+        },
+        {
+          "url": "https://www.pnnl.gov/projects/ngfp/faq",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pnnl.gov/projects/ngfp/faq",
+          "error": null,
+          "sha256": "caaad385aeab24b38f61c14388024edecdc53a33be9a82bb4dc8eec50671a297"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "nnsa-impact",
+      "title": "NNSA IMPACT Internship Program, next cycle awaited",
+      "outcome": "partial",
+      "verifiedDateRetained": null,
+      "sourcesAttempted": [
+        {
+          "url": "https://orise.orau.gov/NNSA-IMPACT/",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/NNSA-IMPACT/",
+          "error": null,
+          "sha256": "6f7cb7bfa9e88e52065fe0077f2e4d9e847aeb4600cd2f207c926c4fa98a0be4"
+        },
+        {
+          "url": "https://orise.orau.gov/NNSA-IMPACT/application-requirements.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/NNSA-IMPACT/application-requirements.html",
+          "error": null,
+          "sha256": "3484887885cbde5f330998841d669059bb4199fe24f8500c2e3dfabca5823b6c"
+        },
+        {
+          "url": "https://orise.orau.gov/NNSA-IMPACT/program-details.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/NNSA-IMPACT/program-details.html",
+          "error": null,
+          "sha256": "9bcaac4d372a5a24707b007c12d6a74d9ea462d7814e0446f33b20a4872b72df"
+        },
+        {
+          "url": "https://orise.orau.gov/NNSA-IMPACT/faq.html",
+          "httpStatus": 200,
+          "finalUrl": "https://orise.orau.gov/NNSA-IMPACT/faq.html",
+          "error": null,
+          "sha256": "a3cfe1743488c0a5b7bdcd132ac1a1a9b611f317876cd772cda1f41f5b8d7633"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    },
+    {
+      "id": "pnnl-national-security-internship",
+      "title": "PNNL National Security Internship Program (NSIP)",
+      "outcome": "partial",
+      "verifiedDateRetained": null,
+      "sourcesAttempted": [
+        {
+          "url": "https://www.pnnl.gov/national-security-internship",
+          "httpStatus": 200,
+          "finalUrl": "https://www.pnnl.gov/national-security-internship",
+          "error": null,
+          "sha256": "bd148e16acb16e68b0f878ca2fa6091f4b1c64f3051adb40093c45fff602cebc"
+        }
+      ],
+      "finding": "Fresh source access was attempted; page response or unchanged content alone does not verify current eligibility, deadlines, funding, benefits and application requirements."
+    }
+  ],
+  "limitations": [
+    "This run refreshed direct access for the official source URLs retained from the December 7 report. It did not substantively reread all eligibility, benefits and application documents for all listings; all 103 are honestly classified as partial.",
+    "No verified new opportunity or factual catalog change was supported by this access-only pass.",
+    "403/429 and technical request failures are not interpreted as program closure. A 404 on a specific vacancy does not establish that the sponsor program ended."
+  ],
+  "validation": "python scripts/validate.py: OK, 107 items; python scripts/build_outputs.py: completed (103 feed items, 14 closing items); Node tests: 14 passed; browser test could not start because Playwright is not installed in this checkout."
+}
