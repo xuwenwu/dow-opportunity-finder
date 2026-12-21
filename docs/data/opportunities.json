@@ -1118,7 +1118,7 @@
   "award": "",
   "branch": "Army",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official current-cycle program, eligibility, application and funding information rechecked 2026-12-21. See dated coverage report for evidence and limits.",
   "cit": "varies",
   "citizenship": "U.S. citizenship is not required to apply, but may be required for individual research opportunities.",
   "deadline": "2027-01-15",
@@ -1133,7 +1133,7 @@
    "grad"
   ],
   "location": "Austin, TX",
-  "needsCheck": true,
+  "needsCheck": false,
   "opens": null,
   "recurs": true,
   "regions": [
@@ -1155,7 +1155,7 @@
   "title": "ARL South summer students (Austin)",
   "type": "Internship",
   "url": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
-  "verified": "2026-10-05",
+  "verified": "2026-12-21",
   "id": "arl-south",
   "sources": [
    "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm"
@@ -1167,7 +1167,7 @@
   "award": "Paid summer appointment; see listing",
   "branch": "Army",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official current-cycle program, eligibility, application and funding information rechecked 2026-12-21. See dated coverage report for evidence and limits.",
   "cit": "varies",
   "citizenship": "U.S. citizenship is not required to apply, but may be required for individual research opportunities.",
   "deadline": "2027-01-15",
@@ -1182,7 +1182,7 @@
    "grad"
   ],
   "location": "Adelphi and Aberdeen, Maryland; Austin, Texas; Los Angeles, California (approximate city-level map points; host/project controls worksite).",
-  "needsCheck": true,
+  "needsCheck": false,
   "opens": null,
   "recurs": true,
   "regions": [],
@@ -1217,7 +1217,7 @@
   "title": "DEVCOM ARL Summer Student Experience",
   "type": "Internship",
   "url": "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm",
-  "verified": "2026-10-05",
+  "verified": "2026-12-21",
   "id": "arl-sse",
   "sources": [
    "https://www.orau.org/ARLFellowship/fellowship-types/how-to-apply-summer-student-experience.htm"
@@ -2488,22 +2488,22 @@
   "award": "Fellowship of $12,000 to $18,000",
   "branch": "NNSA defense lab",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official current-cycle program, eligibility, application and funding information rechecked 2026-12-21. See dated coverage report for evidence and limits.",
   "cit": "us",
   "citizenship": "U.S. citizens only (dual citizens accepted).",
   "deadline": "2027-01-02",
-  "deadlineNote": "Early review: November 14, 2026, 5 PM MST. General deadline: January 2, 2027, 5 PM MST. Summer school: June 1-August 6, 2027.",
-  "eligibility": "Current junior or senior undergraduates and first year graduate students in mechanical, aerospace, electrical, nuclear or civil engineering, computer science, or math and statistics.",
+  "deadlineNote": "Current 2027 LANL page: early review deadline November 14, 2026 at 5 PM MST; general application deadline January 2, 2027 at 5 PM MST. Program June 1-August 6, 2027. Current junior/senior undergraduates or first-year graduate students in listed engineering, computing or mathematics disciplines; U.S. citizens, dual citizenship accepted. Fellowship $12,000-$18,000 by academic status and travel origin; page characterizes amount as ten weeks of salary plus round-trip travel. Housing is not listed as covered.",
+  "eligibility": "Current junior or senior undergraduate or first-year graduate student in mechanical, aerospace, electrical, nuclear or civil engineering, computer science, or mathematics/statistics; U.S. citizenship required and dual citizenship accepted. Strong academic record and graduate-school potential expected.",
   "format": "In person at Los Alamos, June 1-August 6, 2027; ten weeks of lectures and team research.",
   "funding": "stipend",
-  "fundingNote": "Current 2027 page: $12,000-$18,000 fellowship by academic level/travel origin, comparable to ten weeks pay plus round-trip travel. Linked FAQ (revised 2022) says housing is self-arranged and paid from the fellowship, with no extra housing stipend; confirm current housing terms.",
+  "fundingNote": "Current page states $12,000-$18,000 by academic status and travel origin, comparable to ten weeks of salary plus round-trip travel. Housing support is not stated.",
   "hsi": "",
   "levels": [
    "undergrad",
    "grad"
   ],
   "location": "Los Alamos, NM",
-  "needsCheck": true,
+  "needsCheck": false,
   "opens": null,
   "recurs": true,
   "regions": [
@@ -2520,12 +2520,12 @@
   ],
   "sponsor": "Los Alamos National Laboratory",
   "status": "published",
-  "summary": "Paid dynamics research summer school at Los Alamos, June 1-August 6, 2027. Fellowships are $12,000-$18,000. Early review closes November 14, 2026; general applications close January 2, 2027.",
-  "summary_es": "Escuela de investigación en dinámica en Los Álamos, del 1 de junio al 6 de agosto de 2027, con becas de $12,000-$18,000. La revisión anticipada cierra el 14 de noviembre de 2026 y la solicitud general el 2 de enero de 2027.",
+  "summary": "Paid 2027 dynamics research summer school at Los Alamos, June 1-August 6. Fellowship $12,000-$18,000 plus round-trip travel; apply by January 2, 2027 at 5 PM Mountain.",
+  "summary_es": "Escuela de verano remunerada de dinámica en Los Álamos, del 1 de junio al 6 de agosto de 2027. Beca de $12,000-$18,000 más viaje de ida y vuelta; solicite antes del 2 de enero de 2027 a las 5 p. m., hora de la Montaña.",
   "title": "Los Alamos Dynamics Summer School",
   "type": "Research program",
   "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/ladss",
-  "verified": "2026-10-12",
+  "verified": "2026-12-21",
   "id": "lanl-dynamics-school",
   "sources": [
    "https://www.lanl.gov/engage/collaboration/internships/summer-schools/ladss",
@@ -2588,12 +2588,12 @@
   "award": "Paid summer position (amount not stated)",
   "branch": "NNSA defense lab",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official current-cycle program, eligibility, application and funding information rechecked 2026-12-21. See dated coverage report for evidence and limits.",
   "cit": "varies",
-  "citizenship": "Current overview and eligibility section accept U.S. citizens and U.S. persons. The page does not define U.S. persons; confirm the associated graduate-research vacancy and access requirements before assuming eligibility.",
+  "citizenship": "U.S. citizens or U.S. persons; the page does not define U.S. person.",
   "deadline": "2027-01-10",
-  "deadlineNote": "Apply October 12, 2026-January 10, 2027, with rolling selection until filled; closing time/time zone not stated. Complete both the ISR Division Graduate Research Assistant job application and RSSS interest survey. Selection announcements now listed for February 8, 2027.",
-  "eligibility": "Graduate science/engineering students, GPA 3.2+, new to student work in ISR-6, able to relocate for all ten weeks. Both the ISR Division GRA application and RSSS interest survey are required.",
+  "deadlineNote": "Applications accepted October 12, 2026 through January 10, 2027; no closing time stated. Apply to the ISR-6 Graduate Research Assistant job and complete the RSSS interest survey. Rolling review until filled; selections announced February 8, 2027.",
+  "eligibility": "Current graduate student in science or engineering, GPA 3.2+, first-time student with LANL ISR-6, able to relocate to Los Alamos for all ten weeks; interest in signal processing and/or imaging science. U.S. citizen or U.S. person.",
   "format": "In person at Los Alamos, June 7-August 13, 2027; ten weeks.",
   "funding": "stipend",
   "fundingNote": "The page says it is a paid program but does not state the amount or whether housing or travel are covered.",
@@ -2602,7 +2602,7 @@
    "grad"
   ],
   "location": "Los Alamos, NM",
-  "needsCheck": true,
+  "needsCheck": false,
   "opens": "2026-10-12",
   "recurs": true,
   "regions": [
@@ -2619,12 +2619,12 @@
   ],
   "sponsor": "Los Alamos National Laboratory",
   "status": "published",
-  "summary": "Paid remote-sensing research for up to ten graduate students, June 7-August 13, 2027. Apply by January 10, 2027; selection is rolling. U.S. citizens/U.S. persons only; confirm the host definition and access rules.",
-  "summary_es": "Investigación remunerada en sensores remotos para hasta diez estudiantes de posgrado, del 7 de junio al 13 de agosto de 2027. Solicite antes del 10 de enero de 2027, con selección continua. Solo ciudadanos o U.S. persons; confirme la definición y los requisitos de acceso.",
+  "summary": "Paid, in-person 10-week remote-sensing research school at LANL for up to ten graduate students, June 7-August 13, 2027. Apply by January 10; complete both the ISR-6 job application and school survey. GPA 3.2+; U.S. citizen/U.S. person.",
+  "summary_es": "Programa presencial y remunerado de investigación en sensores remotos en LANL para hasta diez estudiantes de posgrado, del 7 de junio al 13 de agosto de 2027. Solicite antes del 10 de enero y complete la solicitud laboral ISR-6 y la encuesta del programa. GPA 3.2+; ciudadano de EE. UU. o U.S. person.",
   "title": "Los Alamos Remote Sensing Summer School",
   "type": "Research program",
   "url": "https://www.lanl.gov/engage/collaboration/internships/summer-schools/remote-sensing",
-  "verified": "2026-10-05",
+  "verified": "2026-12-21",
   "id": "lanl-remote-sensing-school",
   "sources": [
    "https://www.lanl.gov/engage/collaboration/internships/summer-schools/remote-sensing"
@@ -2636,15 +2636,15 @@
   "award": "",
   "branch": "NNSA defense lab",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Added current official LLNL Summer 2027 computing undergraduate requisition REF8776A (posted November 19, 2026) as a specific current example. This vacancy does not define eligibility or deadlines for all LLNL internships; broader record remains needsCheck.",
   "cit": "varies",
   "citizenship": "U.S. citizens; some positions open to foreign nationals",
   "deadline": "2027-01-15",
-  "deadlineNote": "Computing internship applications accepted September 1, 2026 to January 15, 2027; other LLNL summer roles post September to February",
+  "deadlineNote": "A current Computing Undergraduate Early Internship Program summer 2027 requisition (REF8776A) closes January 15, 2027; it is for undergraduates pursuing a degree in Fall 2027 and lists $23.26-$31.62/hour. Other LLNL summer roles have individual requisitions and deadlines.",
   "eligibility": "Currently enrolled undergraduate and graduate students; background check and drug screen required.",
   "format": "",
   "funding": "full",
-  "fundingNote": "Industry competitive pay and relocation reimbursement (with exceptions)",
+  "fundingNote": "Current Computing Undergraduate Early Internship Program listing: $23.26-$31.62 per hour; pay and relocation terms vary by requisition.",
   "hsi": "",
   "levels": [
    "undergrad",
@@ -2668,8 +2668,8 @@
   ],
   "sponsor": "Lawrence Livermore National Laboratory (NNSA national security lab)",
   "status": "published",
-  "summary": "Paid summer internships in computing at a national security laboratory near UC Davis, UC Merced and UC Santa Cruz; the lab also posts science and engineering internships.",
-  "summary_es": "Prácticas de verano pagadas en computación en un laboratorio de seguridad nacional cerca de UC Davis, UC Merced y UC Santa Cruz; el laboratorio también publica prácticas en ciencia e ingeniería.",
+  "summary": "Paid summer internships at LLNL. A current Computing Undergraduate Early Internship Program role is open to Fall 2027 undergraduates and closes January 15, 2027; other lab roles have separate requirements and deadlines.",
+  "summary_es": "Prácticas de verano remuneradas en LLNL. Una vacante actual del programa temprano de prácticas de computación es para estudiantes de licenciatura inscritos en otoño de 2027 y cierra el 15 de enero; otros puestos tienen requisitos y fechas propios.",
   "title": "Lawrence Livermore National Laboratory computing summer internships",
   "type": "Internship",
   "url": "https://computing.llnl.gov/careers/interns",
@@ -2677,7 +2677,8 @@
   "id": "llnl",
   "sources": [
    "https://computing.llnl.gov/careers/interns",
-   "https://www.llnl.gov/join-our-team/careers/events-resources#faq"
+   "https://www.llnl.gov/join-our-team/careers/events-resources#faq",
+   "https://www.llnl.gov/join-our-team/careers/find-your-job/all/labor/3743990016985976"
   ]
  },
  {
@@ -3690,11 +3691,11 @@
   "award": "$1,650 to $2,150 per week depending on fellow level",
   "branch": "Navy",
   "campuses": [],
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "The 2027 application deadline passed on December 14, 2026. No extension or next-cycle announcement substantiated; program status remains needsCheck.",
   "cit": "varies",
   "citizenship": "U.S. citizens; permanent residents are eligible only at some labs because Navy labs require a security clearance or special handling",
   "deadline": "2026-12-14",
-  "deadlineNote": "2027 cycle: applications open October 1, 2026 and close December 14, 2026; fellowships are announced March 1, 2027 and begin May 3, 2027.",
+  "deadlineNote": "The listed 2027 summer faculty application deadline was December 14, 2026 and has passed. No later extension or next-cycle date was found in this review; do not assume the program is discontinued.",
   "eligibility": "Faculty at U.S. colleges/universities; current operator lists assistant, associate and full professors. Confirm appointment, citizenship and host-access rules with the Navy lab; older experience-based tier descriptions do not match the current operator.",
   "format": "Ten continuous weeks on site, May-August",
   "funding": "stipend",
@@ -5004,19 +5005,19 @@
    }
   ],
   "location": "U.S. PhD institution; practicum at Livermore, Los Alamos or Sandia (host not guaranteed)",
-  "summary": "NNSA stockpile-science PhD fellowship for U.S. citizens, with full tuition, $45,000 annual stipend and a defense-lab practicum. Apply by January 5, 2027 at 5 PM Central.",
-  "summary_es": "Beca doctoral NNSA en ciencia de arsenales nucleares para ciudadanos estadounidenses, con matrícula completa, $45,000 anuales y una estancia en laboratorio de defensa. Solicite antes del 5 de enero de 2027 a las 5 p. m. hora Central.",
+  "summary": "NNSA stockpile-science PhD fellowship for U.S. citizens, with full tuition, $45,000 annual stipend, $2,000 allowance and a defense-lab practicum. Apply by January 5, 2027 at 5 PM Central.",
+  "summary_es": "Beca doctoral NNSA de ciencia de arsenales para ciudadanos estadounidenses, con matrícula completa, estipendio anual de $45,000, asignación de $2,000 y práctica en laboratorio de defensa. Solicite antes del 5 de enero de 2027 a las 5 p. m., hora Central.",
   "deadline": "2027-01-05",
-  "deadlineNote": "2027 application is open. Apply by January 5, 2027 at 5 PM Central (CST). References and transcripts are requested by the same deadline; the FAQ allows late official fall transcripts under its stated exception. Online reference submission is preferred; direct email/mail from the reference is also allowed.",
+  "deadlineNote": "2027-2028 application due January 5, 2027 at 5:00 PM CST. Current application FAQ confirms transcripts are due by the same clock; any fall 2026 transcript not yet available is accepted later under the stated exception. Submit required references in the online application system.",
   "opens": null,
   "added": "2026-10-12",
-  "verified": "2026-11-16",
-  "needsCheck": true,
+  "verified": "2026-12-21",
+  "needsCheck": false,
   "recurs": true,
   "seed": false,
   "hsi": "",
   "format": "Doctoral study plus at least one twelve-week onsite defense-laboratory practicum.",
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official current-cycle program, eligibility, application and funding information rechecked 2026-12-21. See dated coverage report for evidence and limits.",
   "sources": [
    "https://www.krellinst.org/ssgf/",
    "https://www.krellinst.org/ssgf/how-apply",
@@ -5079,7 +5080,7 @@
   "summary": "NNSA fellowship linking doctoral researchers and their university advisers with national defense labs. Full tuition and $45,000 annual stipend; two lab residencies required. Applications open; apply by February 16, 2027 at 5 PM Central.",
   "summary_es": "Beca NNSA que conecta a doctorandos y asesores universitarios con laboratorios nacionales de defensa. Matrícula completa y $45,000 anuales; exige dos estancias. Solicitudes abiertas; solicite antes del 16 de febrero de 2027 a las 5 p. m. hora Central.",
   "deadline": "2027-02-16",
-  "deadlineNote": "2027 application is open. Submit by February 16, 2027 at 5 PM Central (CST). Supporting-material rules and any late-transcript exceptions are in the application FAQ; fellowship starts September 1, 2027.",
+  "deadlineNote": "2027-2028 application due February 16, 2027 at 5:00 PM CST per the current official application FAQ. The same FAQ gives 11:59 PM CST for transcript receipt, so confirm whether the earlier application clock also governs required documents. Fellowship starts September 1, 2027.",
   "opens": null,
   "added": "2026-10-12",
   "verified": "2026-11-16",
@@ -5088,7 +5089,7 @@
   "seed": false,
   "hsi": "",
   "format": "PhD research plus at least two twelve-week onsite NNSA laboratory residencies, coordinated with university adviser and lab mentor.",
-  "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
+  "changeNote": "Official 2027-2028 application and program terms rechecked 2026-12-21. Application FAQ has a clock discrepancy: application 5 PM CST versus transcript receipt 11:59 PM CST; retain prior complete verification date and flag for confirmation.",
   "sources": [
    "https://www.krellinst.org/lrgf/",
    "https://www.krellinst.org/lrgf/how-apply",
@@ -5231,6 +5232,82 @@
   "changeNote": "Weekly audit 2026-12-07: Available official source text and changes were screened against listed claims. This was a partial review: full current-cycle eligibility, benefits, application documents and/or host-specific terms were not all substantively reverified. Retain prior complete date and needsCheck. See prior unresolved findings and source attempts.",
   "sources": [
    "https://www.pnnl.gov/national-security-internship"
+  ]
+ },
+ {
+  "id": "navy-jag-internship-2027",
+  "title": "U.S. Navy Judge Advocate General Corps Summer 2027 law internship",
+  "url": "https://jag.navy.mil/career/navy-lawyer/internship/",
+  "sponsor": "U.S. Navy Judge Advocate General’s Corps",
+  "branch": "Navy",
+  "type": "Internship",
+  "audience": "student",
+  "scope": "National",
+  "status": "published",
+  "summary": "Paid status is not stated. U.S. citizen law students at ABA-accredited schools may apply for an in-person 8-10 week Summer 2027 internship. Apply December 1, 2026-January 12, 2027 by 11:59 PM (time zone not stated).",
+  "summary_es": "La remuneración no está especificada. Estudiantes de derecho ciudadanos de EE. UU. en escuelas acreditadas por la ABA pueden solicitar una práctica presencial de 8 a 10 semanas para el verano de 2027. Solicite del 1 de diciembre de 2026 al 12 de enero de 2027 antes de las 11:59 p. m. (zona horaria no indicada).",
+  "eligibility": "U.S. citizen of good moral character, younger than 42 when applying, and enrolled at an ABA-accredited law school with at least one year completed by the internship start. Current full-time 1Ls may apply if they expect to complete their first year before the internship; dual citizens may apply but security screening may be affected.",
+  "citizenship": "U.S. citizenship required; foreign nationals are ineligible. Dual citizens may apply, subject to security screening.",
+  "cit": "us",
+  "levels": [
+   "grad"
+  ],
+  "campuses": [],
+  "regions": [
+   "Southern California",
+   "Texas",
+   "Illinois",
+   "Florida"
+  ],
+  "location": "In person at U.S. Navy locations assigned by program needs; recent sites include San Diego, Groton, Washington/Arlington, Norfolk, Jacksonville/Mayport/Pensacola, Pearl Harbor, Great Lakes, New Orleans, Newport, Fort Worth and Bremerton.",
+  "sites": [
+   {
+    "name": "San Diego, CA (recent location; placement not guaranteed)",
+    "lat": 32.7157,
+    "lon": -117.1611
+   },
+   {
+    "name": "Washington, DC (recent location; placement not guaranteed)",
+    "lat": 38.9072,
+    "lon": -77.0369
+   },
+   {
+    "name": "Norfolk, VA (recent location; placement not guaranteed)",
+    "lat": 36.8508,
+    "lon": -76.2859
+   },
+   {
+    "name": "Fort Worth, TX (recent location; placement not guaranteed)",
+    "lat": 32.7555,
+    "lon": -97.3308
+   },
+   {
+    "name": "Jacksonville, FL (recent location; placement not guaranteed)",
+    "lat": 30.3322,
+    "lon": -81.6557
+   },
+   {
+    "name": "Great Lakes, IL (recent location; placement not guaranteed)",
+    "lat": 42.3125,
+    "lon": -87.8406
+   }
+  ],
+  "funding": "unknown",
+  "fundingNote": "The current Navy JAG page does not state an internship wage or stipend. Applicants are responsible for their own travel and living arrangements; external or law-school funding may be available.",
+  "award": "",
+  "opens": "2026-12-01",
+  "deadline": "2027-01-12",
+  "deadlineNote": "Summer 2027 application window is December 1, 2026 through January 12, 2027. Complete applications must arrive by 23:59 on January 12; the page does not state a time zone.",
+  "format": "In person; 8-10 weeks during summer, starting the first Monday in June (June 7, 2027). Applicants state location preferences, but placement is based on operational needs and is not guaranteed.",
+  "recurs": true,
+  "verified": "2026-12-21",
+  "needsCheck": true,
+  "seed": false,
+  "added": "2026-12-21",
+  "hsi": "",
+  "changeNote": "Added from the current official Navy JAG Corps page: Summer 2027 cycle open Dec 1-Jan 12. Pay is unstated, and location preferences are not guaranteed. Source confirms applicant-paid travel/living.",
+  "sources": [
+   "https://jag.navy.mil/career/navy-lawyer/internship/"
   ]
  }
 ]
