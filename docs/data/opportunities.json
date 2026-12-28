@@ -5244,8 +5244,8 @@
   "audience": "student",
   "scope": "National",
   "status": "published",
-  "summary": "Paid status is not stated. U.S. citizen law students at ABA-accredited schools may apply for an in-person 8-10 week Summer 2027 internship. Apply December 1, 2026-January 12, 2027 by 11:59 PM (time zone not stated).",
-  "summary_es": "La remuneración no está especificada. Estudiantes de derecho ciudadanos de EE. UU. en escuelas acreditadas por la ABA pueden solicitar una práctica presencial de 8 a 10 semanas para el verano de 2027. Solicite del 1 de diciembre de 2026 al 12 de enero de 2027 antes de las 11:59 p. m. (zona horaria no indicada).",
+  "summary": "Unpaid, in-person 8–10 week Summer 2027 Navy JAG internship for eligible U.S. citizen law students. Apply by January 12, 2027 at 11:59 PM (time zone not stated); applicants cover travel and living costs.",
+  "summary_es": "Práctica presencial no remunerada de 8 a 10 semanas en el Navy JAG para el verano de 2027, dirigida a estudiantes de derecho elegibles que sean ciudadanos estadounidenses. Solicite antes del 12 de enero de 2027 a las 11:59 p. m. (zona horaria no indicada); los participantes cubren viaje y manutención.",
   "eligibility": "U.S. citizen of good moral character, younger than 42 when applying, and enrolled at an ABA-accredited law school with at least one year completed by the internship start. Current full-time 1Ls may apply if they expect to complete their first year before the internship; dual citizens may apply but security screening may be affected.",
   "citizenship": "U.S. citizenship required; foreign nationals are ineligible. Dual citizens may apply, subject to security screening.",
   "cit": "us",
@@ -5292,22 +5292,23 @@
     "lon": -87.8406
    }
   ],
-  "funding": "unknown",
-  "fundingNote": "The current Navy JAG page does not state an internship wage or stipend. Applicants are responsible for their own travel and living arrangements; external or law-school funding may be available.",
-  "award": "",
+  "funding": "unpaid",
+  "fundingNote": "The Navy JAG FAQ says internships and externships are currently unfunded. Applicants pay their own travel and living costs; law-school, bar-association, public-service or other external funding may be available.",
+  "award": "Unpaid internship; academic credit or external support may be available",
   "opens": "2026-12-01",
   "deadline": "2027-01-12",
   "deadlineNote": "Summer 2027 application window is December 1, 2026 through January 12, 2027. Complete applications must arrive by 23:59 on January 12; the page does not state a time zone.",
   "format": "In person; 8-10 weeks during summer, starting the first Monday in June (June 7, 2027). Applicants state location preferences, but placement is based on operational needs and is not guaranteed.",
   "recurs": true,
-  "verified": "2026-12-21",
-  "needsCheck": true,
+  "verified": "2026-12-28",
+  "needsCheck": false,
   "seed": false,
   "added": "2026-12-21",
   "hsi": "",
-  "changeNote": "Added from the current official Navy JAG Corps page: Summer 2027 cycle open Dec 1-Jan 12. Pay is unstated, and location preferences are not guaranteed. Source confirms applicant-paid travel/living.",
+  "changeNote": "Weekly verification 2026-12-28: reviewed the current Summer 2027 program page and official FAQ. Confirmed the January 12, 2027 23:59 deadline (timezone unstated), citizenship and ABA law-student eligibility, 8–10 week in-person format, U.S. placements, applicant-paid living/travel, and that the internships are currently unfunded. Source URLs are retained.",
   "sources": [
-   "https://jag.navy.mil/career/navy-lawyer/internship/"
+   "https://jag.navy.mil/career/navy-lawyer/internship/",
+   "https://www.jag.navy.mil/career/navy-lawyer/internship/faq/"
   ]
  }
 ]

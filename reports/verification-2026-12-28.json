@@ -1,0 +1,1124 @@
+{
+  "date": "2026-12-28",
+  "publishedRecords": 104,
+  "substantivelyReviewedThisRun": 1,
+  "partialThisRun": 103,
+  "newRecordsAdded": 0,
+  "records": [
+    {
+      "id": "aeop",
+      "title": "Army STEM internships and fellowships (formerly AEOP)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "aerospace-corp",
+      "title": "The Aerospace Corporation internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "aerovironment-internships",
+      "title": "AeroVironment defense-technology internships",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "af-assure",
+      "title": "Air Force ASSURE undergraduate research (at NSF REU sites)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "af-pcip",
+      "title": "Air Force Premier College Intern Program (PCIP)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "af-sffp",
+      "title": "Air Force Summer Faculty Fellowship Program (on hold)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afosr-yip",
+      "title": "Air Force Young Investigator Program (FY2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-afwerx",
+      "title": "AFRL Scholars at AFWERX",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-catalyst",
+      "title": "AFRL Scholars at Catalyst Campus",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-edwards",
+      "title": "AFRL Scholars at Edwards AFB",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-eglin",
+      "title": "AFRL Scholars at Eglin AFB",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-kirtland",
+      "title": "AFRL Scholars at Kirtland AFB",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-ml-rcp",
+      "title": "AFRL Minority Leaders Research Collaboration Program (ML-RCP)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-repperger",
+      "title": "AFRL Repperger Research Intern Program",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-rome",
+      "title": "AFRL Scholars at Rome Laboratory",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-scholars",
+      "title": "AFRL Scholars Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [
+        "https://afrlscholars.usra.edu/scholarsprogram/",
+        "https://afrlscholars.usra.edu/scholarsprogram/dates/"
+      ],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "afrl-ssc-cgn",
+      "title": "AFRL Scholars at Space Systems Command (SSC/CGN), San Diego",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "anduril-coops-2027",
+      "title": "Anduril engineering co-ops, winter 2027",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "anduril-internships",
+      "title": "Anduril Industries 2027 internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arl-hbcumi-ecp",
+      "title": "DEVCOM ARL HBCU/MI Early Career Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arl-postdoc",
+      "title": "DEVCOM ARL Postdoctoral Fellowship",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arl-rap-faculty",
+      "title": "DEVCOM Army Research Laboratory Faculty Fellowship (RAP)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arl-south",
+      "title": "ARL South summer students (Austin)",
+      "status": "partial",
+      "priorVerified": "2026-12-21",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arl-sse",
+      "title": "DEVCOM ARL Summer Student Experience",
+      "status": "partial",
+      "priorVerified": "2026-12-21",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "arlut",
+      "title": "Applied Research Laboratories student jobs and research assistantships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "army-hbcumi-grad",
+      "title": "Army HBCU/MI Research Teaming: graduate students",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "ascendr-advising",
+      "title": "AscendR Opportunity Advising",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "ascendr-fellowship",
+      "title": "AscendR Fellowship",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "ascendr-research",
+      "title": "AscendR Research faculty grants",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "bae-leap",
+      "title": "BAE Systems U.S. LEAP internships and co-ops",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "boeing-spirit-defense-it-2027",
+      "title": "Boeing / Spirit Defense IT and cybersecurity internship, summer 2027",
+      "status": "partial",
+      "priorVerified": "2026-11-09",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "booz-summer-games",
+      "title": "Booz Allen Summer Games for defense and national-security technology",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "caci-internships",
+      "title": "CACI national-security internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "cyber-csa",
+      "title": "DoW Cyber Service Academy (CSA) Scholarship",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "darpa-yfa",
+      "title": "DARPA Young Faculty Award (YFA 2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "dctc-arizona",
+      "title": "Defense Civilian Training Corps at the University of Arizona",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "devcom-internships",
+      "title": "Army DEVCOM internships and academic programs",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "dow-muri-fy27",
+      "title": "DoW Multidisciplinary University Research Initiative (MURI, FY2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "draper-internships",
+      "title": "Draper defense-research internships and co-ops",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "draper-scholars",
+      "title": "Draper Scholars graduate fellowship, awaiting next cycle",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "durip",
+      "title": "Defense University Research Instrumentation Program (DURIP, FY2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "erdc-cerl",
+      "title": "Construction Engineering Research Laboratory internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "gdms-internships",
+      "title": "General Dynamics Mission Systems internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "general-atomics",
+      "title": "General Atomics summer internships",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "hbcumi-intern",
+      "title": "DoW HBCU/TCU Summer Research Internship Program",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [
+        "https://dowhbcutcuinternship.com/application-details-instructions/",
+        "https://dowhbcutcuinternship.com/faqs/"
+      ],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "hii-internships",
+      "title": "HII defense internships, shipbuilding and Mission Technologies",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "hpcmp-fix",
+      "title": "HPCMP Faculty Immersion Experience (FIX)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "hpcmp-hip",
+      "title": "HPCMP High Performance Computing Internship Program (HIP)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "ic-postdoc",
+      "title": "Intelligence Community Postdoctoral Research Fellowship Program",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "jhu-apl-defense-internships",
+      "title": "Johns Hopkins APL national-defense research internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "l3harris-internships",
+      "title": "L3Harris defense internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "lanl",
+      "title": "Los Alamos National Laboratory student programs",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "lanl-dynamics-school",
+      "title": "Los Alamos Dynamics Summer School",
+      "status": "partial",
+      "priorVerified": "2026-12-21",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "lanl-quantum-school",
+      "title": "Los Alamos Quantum Computing Summer School Fellowship",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "lanl-remote-sensing-school",
+      "title": "Los Alamos Remote Sensing Summer School",
+      "status": "partial",
+      "priorVerified": "2026-12-21",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "llnl",
+      "title": "Lawrence Livermore National Laboratory computing summer internships",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "lockheed-internships",
+      "title": "Lockheed Martin defense internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "mit-lincoln-summer",
+      "title": "MIT Lincoln Laboratory Summer Research Program",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "mitre-national-security-intern",
+      "title": "MITRE National Security Intern Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "navsea-neec",
+      "title": "Naval Engineering Education Consortium (NEEC) faculty-student research",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nawcad-ssep",
+      "title": "NAWCAD STEM Student Employment Program",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nawctsd",
+      "title": "NAWC Training Systems Division (NREIP host)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nawcwd",
+      "title": "NAWC Weapons Division student programs",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "ndseg",
+      "title": "NDSEG Fellowship",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nhrc-san-diego",
+      "title": "Naval Health Research Center, San Diego (NREIP host)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "niwc-pacific",
+      "title": "NIWC Pacific student internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nmsu-crew",
+      "title": "NMSU PSL, Classified Ready Employee Workforce (CREW)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nnss",
+      "title": "Nevada National Security Site student program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "northrop",
+      "title": "Northrop Grumman summer internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nps-monterey",
+      "title": "Naval Postgraduate School internships (NREIP host)",
+      "status": "partial",
+      "priorVerified": "2026-11-30",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nrc-rap",
+      "title": "NRC Research Associateship Programs",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nreip",
+      "title": "Naval Research Enterprise Internship Program (NREIP)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [
+        "https://www.navalsteminterns.us/internships/nreip/"
+      ],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nsa-summer-internships",
+      "title": "NSA Summer Internships (Summer 2027)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nswc-corona",
+      "title": "NSWC Corona Division (NREIP host)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nswc-port-hueneme",
+      "title": "NSWC Port Hueneme Division (NREIP host)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nswc-port-hueneme-ssep",
+      "title": "NSWC Port Hueneme STEM Student Employment Program (SSEP)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "onr-sabbatical",
+      "title": "ONR Sabbatical Leave Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "onr-sfrp",
+      "title": "ONR Summer Faculty Research Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "onr-yip",
+      "title": "ONR Young Investigator Program (FY2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "peraton-internships",
+      "title": "Peraton national-security internships and co-ops",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "picatinny",
+      "title": "DEVCOM Armaments Center student programs (Picatinny Arsenal)",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "rtx-tucson",
+      "title": "RTX Raytheon internships in Tucson",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "sandia",
+      "title": "Sandia National Laboratories internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "scale",
+      "title": "SCALE Microelectronics Research and Career Pathways",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "shield-ai-software-2027",
+      "title": "Shield AI software engineering internship, summer 2027",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "smart",
+      "title": "SMART Scholarship for Service",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "smart-webinars",
+      "title": "SMART application webinars and tips",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "smdc-stem-internship",
+      "title": "Army SMDC Technical Center STEM Internship (Summer 2027)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "snc-internships",
+      "title": "SNC aerospace and national-security internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "snc-stem-scholarship",
+      "title": "SNC STEM Scholarship",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "swe-rtx-scholarship",
+      "title": "SWE RTX Scholarship, awaiting next cycle",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "swri",
+      "title": "Southwest Research Institute summer internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "textron-systems-internships",
+      "title": "Textron Systems defense internships",
+      "status": "partial",
+      "priorVerified": "2026-12-07",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "uc-ppfp-national-labs",
+      "title": "UC President’s Postdoctoral Fellowship, National Laboratories",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "usaisr",
+      "title": "Army Institute of Surgical Research summer research",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "usc-ict-summer",
+      "title": "USC Institute for Creative Technologies Summer Research Program",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "viceroy-scholars",
+      "title": "VICEROY Scholars MAVEN and ENVOY Internships",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "wsmr",
+      "title": "Test Resource Management Center (TRMC) internships at DoW test ranges",
+      "status": "partial",
+      "priorVerified": "2026-10-05",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nnsa-stockpile-science-fellowship",
+      "title": "DOE NNSA Stockpile Science Graduate Fellowship (SSGF)",
+      "status": "partial",
+      "priorVerified": "2026-12-21",
+      "verified": null,
+      "needsCheck": false,
+      "officialEvidence": [
+        "https://www.krellinst.org/ssgf/how-apply",
+        "https://www.krellinst.org/ssgf/how-apply/frequently-asked-questions"
+      ],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nnsa-laboratory-residency-fellowship",
+      "title": "DOE NNSA Laboratory Residency Graduate Fellowship (LRGF)",
+      "status": "partial",
+      "priorVerified": "2026-11-16",
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nnsa-graduate-fellowship",
+      "title": "NNSA Graduate Fellowship Program (NGFP), next cycle awaited",
+      "status": "partial",
+      "priorVerified": null,
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "nnsa-impact",
+      "title": "NNSA IMPACT Internship Program, next cycle awaited",
+      "status": "partial",
+      "priorVerified": null,
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "pnnl-national-security-internship",
+      "title": "PNNL National Security Internship Program (NSIP)",
+      "status": "partial",
+      "priorVerified": null,
+      "verified": null,
+      "needsCheck": true,
+      "officialEvidence": [],
+      "note": "Full current-cycle eligibility, funding, deadline and application-document review was not completed this run; prior verification date retained. See prior dated reports for last documented evidence."
+    },
+    {
+      "id": "navy-jag-internship-2027",
+      "title": "U.S. Navy Judge Advocate General Corps Summer 2027 law internship",
+      "status": "fully-reviewed",
+      "priorVerified": "2026-12-28",
+      "verified": "2026-12-28",
+      "needsCheck": false,
+      "officialEvidence": [
+        "https://www.jag.navy.mil/career/navy-lawyer/internship/",
+        "https://www.jag.navy.mil/career/navy-lawyer/internship/faq/"
+      ],
+      "note": "Current program page and FAQ substantively reviewed; unfunded terms corrected."
+    }
+  ],
+  "officialEvidenceChecked": [
+    {
+      "record": "navy-jag-internship-2027",
+      "urls": [
+        "https://www.jag.navy.mil/career/navy-lawyer/internship/",
+        "https://www.jag.navy.mil/career/navy-lawyer/internship/faq/"
+      ],
+      "findings": [
+        "Summer 2027 window Dec 1, 2026-Jan 12, 2027; complete applications due 23:59 Jan 12 (timezone not stated).",
+        "Eligible law students at ABA-accredited schools; U.S. citizenship required, dual citizens may apply subject to screening; first-year completion by start.",
+        "In-person 8-10 weeks; U.S. sites, placement not guaranteed.",
+        "Current FAQ states internships are unfunded; applicant responsible for travel and living."
+      ]
+    },
+    {
+      "record": "nreip",
+      "urls": [
+        "https://www.navalsteminterns.us/internships/nreip/"
+      ],
+      "findings": [
+        "Official Summer 2027 enrollment is ended; deadline extended to Dec 2, 2026 for weather impacts.",
+        "Official page currently states the 10-week program and stipend levels; exceptions vary by lab. No close time stated for the extension."
+      ]
+    },
+    {
+      "record": "afrl-scholars",
+      "urls": [
+        "https://afrlscholars.usra.edu/scholarsprogram/",
+        "https://afrlscholars.usra.edu/scholarsprogram/dates/"
+      ],
+      "findings": [
+        "Official dates page: Summer 2027 application open Oct 12, 2026 through Jan 11, 2027, 23:59:59 US/Central. Existing listed date retained; rates remain prior-session table and host/project terms require confirmation."
+      ]
+    },
+    {
+      "record": "nnsa-stockpile-science-fellowship",
+      "urls": [
+        "https://www.krellinst.org/ssgf/how-apply",
+        "https://www.krellinst.org/ssgf/how-apply/frequently-asked-questions"
+      ],
+      "findings": [
+        "Official 2027-2028 application page and FAQ confirm Jan 5, 2027 deadline, transcripts and reference letters due then; unavailable fall transcript exception is stated. Existing content retained."
+      ]
+    },
+    {
+      "record": "hbcumi-intern",
+      "urls": [
+        "https://dowhbcutcuinternship.com/application-details-instructions/",
+        "https://dowhbcutcuinternship.com/faqs/"
+      ],
+      "findings": [
+        "Current application instructions specify 2027 applications Oct 26, 2026-Jan 13, 2027 at 11:59 PM ET. FAQ still contains stale 2026 wording, so needsCheck retained."
+      ]
+    }
+  ],
+  "unresolved": [
+    "The full bulk refresh of official source URLs did not complete; no conclusion was drawn from inaccessible or stalled requests.",
+    "The 103 other published records were not substantively re-reviewed this run; their prior verified dates and current flags remain unchanged.",
+    "No additional opportunity discovery pass completed this run."
+  ],
+  "limitations": "This was partial coverage. A working link or search result alone was not counted as substantive verification. No dates were advanced for partial records."
+}
